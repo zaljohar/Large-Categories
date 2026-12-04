@@ -1,0 +1,17 @@
+MLEST.Reference.FinalExpanded.two_level_exists :
+  ∃ B, ∃ (_ : Nonempty B) (_ : Countable B), ∃ m, MLEST.CompositionArithmetic.TwoLevelTheory m
+MLEST.Reference.FinalExpanded.expanded_model_exists : MLEST.CompositionArithmetic.ExpandedModelExists
+MLEST.Reference.FinalExpanded.expanded_model_with_categories :
+  ∃ A,
+    ∃ (_ : Nonempty A),
+      ∃ m,
+        MLEST.CompositionArithmetic.ExpandedTheory m ∧
+          MLEST.CompositionArithmetic.InternalCat.HasInternalCat m ∧
+            MLEST.CompositionArithmetic.InternalCat.HasAllInternalFunctorCategories m
+MLEST.Reference.FinalExpanded.expanded_reference_consistent : MLEST.Reference.FinalExpanded.ExpandedReferenceConsistent
+'MLEST.Reference.FinalExpanded.expanded_model_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.FinalExpanded.expanded_model_with_categories' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.Reference.FinalExpanded.expanded_reference_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.FinalExpanded.two_level_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

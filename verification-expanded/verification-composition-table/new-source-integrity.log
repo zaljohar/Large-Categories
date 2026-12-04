@@ -1,0 +1,6 @@
+MLEST/MixedTableSyntax.lean: OK
+MLEST/MixedTableQuery.lean: OK
+MLEST/AuxiliaryCompositionTable.lean: OK
+AuditExactCompositionTable.lean: OK
+scripts/check-exact-composition-table.sh: OK
+.github/workflows/check-exact-composition-table.yml: OK

@@ -1,0 +1,3 @@
+'MLEST.Reference.FinalExpanded.two_level_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.FinalExpanded.expanded_model_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.FinalExpanded.expanded_reference_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]

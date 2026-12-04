@@ -1,0 +1,1 @@
+All four external checkers accepted the full endpoint export.

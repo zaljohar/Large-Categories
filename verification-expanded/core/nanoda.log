@@ -1,0 +1,4 @@
+Error: Nat lit extension disallowed by checker execution config, but export file contains a nat literal "{\"ie\":1385,\"natVal\":\"1\"}\n"
+
+run with `-h` or `--help` for help
+Exit status: 1

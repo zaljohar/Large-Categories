@@ -1,0 +1,14 @@
+check	local_result	independent_result	evidence
+Kernel	PASS	PASS	kernel/PASS.txt
+Lock 1	DIAGNOSTIC_PASS	BLOCKED	core/comparator.log
+Lock 2	PASS	PASS	kernel/replay.log
+Lock 3	PASS	PASS	full/con-leche.log
+Lock 4	PASS	PASS	full/con-ron.log
+Lock 5	PASS	PASS	full/nanoda.log and full/lean4lean.log
+S1	PASS	NOT_RUN	Scoped substitution and arithmetic and table compiler semantics
+S2	PASS	NOT_RUN	Exact table and named arithmetic graph fidelity
+S3	PASS	NOT_RUN	Comprehension and full expanded law set
+S4	PASS	NOT_RUN	Simultaneous expanded model and categories
+S5	PASS	NOT_RUN	PA and Z2 schema decoding
+S6	PASS	NOT_RUN	Frozen-original digests; exact source normalization; dependency checks
+S7	PASS	NOT_RUN	Model satisfaction and deduction soundness

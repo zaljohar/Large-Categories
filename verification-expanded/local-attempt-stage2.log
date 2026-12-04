@@ -1,0 +1,17 @@
+MLEST/Specification.lean: OK
+MLEST/CompositionArithmetic.lean: OK
+MLEST/ShiftTransport.lean: OK
+MLEST/ShiftCertification.lean: OK
+MLEST/ArithmeticTransport.lean: OK
+MLEST/TwoLevelCertification.lean: OK
+MLEST/EnlargementWithCopy.lean: OK
+MLEST/AdvanceWithAgreement.lean: OK
+MLEST/NamedPreservation.lean: OK
+MLEST/MixedTable.lean: OK
+MLEST/TwoLevelCompletion.lean: OK
+MLEST/ReservoirHull.lean: OK
+MLEST/ReservoirMatching.lean: OK
+MLEST/FixedEnumeration.lean: OK
+scripts/check-expanded-progress.sh: line 7: lake: command not found
+
+Exit status: 127

@@ -1,0 +1,27 @@
+Prefix equations: 43740 finite cases passed (both directions).
+Induction valuation reindexing: 1620 finite cases passed.
+vertex0: PASS (finite vertex and hence edge maps)
+vertex1: PASS (finite vertex and hence edge maps)
+vertex2: PASS (finite vertex and hence edge maps)
+collapse00: PASS (finite vertex and hence edge maps)
+collapse12: PASS (finite vertex and hence edge maps)
+shared01: PASS (finite vertex and hence edge maps)
+shared12: PASS (finite vertex and hence edge maps)
+shared23: PASS (finite vertex and hence edge maps)
+shared02: PASS (finite vertex and hence edge maps)
+shared13: PASS (finite vertex and hence edge maps)
+shared03: PASS (finite vertex and hence edge maps)
+section0: PASS (finite vertex and hence edge maps)
+section1: PASS (finite vertex and hence edge maps)
+collapse01: PASS (finite vertex and hence edge maps)
+collapse02: PASS (finite vertex and hence edge maps)
+collapse11: PASS (finite vertex and hence edge maps)
+collapse13: PASS (finite vertex and hence edge maps)
+Vertex coverage, arrow coverage, and short-edge membership: PASS
+SANITY CHECK ONLY: no claim of Lean elaboration or represented filler existence.
+PASS: 3 vertices, 6 edges, 10 triangles; precisely 3 mixed triangles
+PASS: 21600 composition equations in a noncommutative finite test category
+PASS: 648 instances distinguish the correct long-edge order from reversal
+PASS: all 4 vertices, 10 edges, 19/20 face-covered triangles; omitted triangle 023
+PASS: all 3 pairwise face intersections, including identity edges
+PASS: 43200 composition equations, including 2160 omitted-triangle checks

@@ -1,0 +1,7 @@
+[anonymous]:thmDecl MLEST.Reference.GroundArrayData.assign_tag_view: lean4lean took 1186
+[anonymous]:thmDecl MLEST.Reference.MixedTableSyntax.tableQuery_correct: lean4lean took 13315
+[anonymous]:thmDecl MLEST.CompositionArithmetic.InternalCat.image_cases_two: lean4lean took 1315
+[anonymous]:thmDecl MLEST.CompositionArithmetic.InternalCat.CylinderIndex.triple_triangle_cover: lean4lean took 7101
+[anonymous]:thmDecl _private.MLEST.AuxiliaryUC.0.MLEST.Reference.GroundArrayData.auxiliaryMembership.match_1.eq_15: lean4lean took 1146
+checked 13074 declarations
+Exit status: 0

@@ -1,0 +1,7 @@
+MLEST/Specification.lean: OK
+MLEST/CompositionArithmetic.lean: OK
+MLEST/ShiftTransport.lean: OK
+MLEST/ShiftCertification.lean: OK
+MLEST/ArithmeticTransport.lean: OK
+MLEST/TwoLevelCertification.lean: OK
+scripts/check-expanded-progress.sh: line 7: lake: command not found

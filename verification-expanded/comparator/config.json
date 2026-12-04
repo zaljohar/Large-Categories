@@ -1,0 +1,7 @@
+{
+  "challenge_module": "ExpandedReference",
+  "solution_module": "MLEST.FinalExpandedSoundnessCore",
+  "theorem_names": ["MLEST.Reference.FinalExpanded.expanded_model_exists"],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

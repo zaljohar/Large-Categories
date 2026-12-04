@@ -1,0 +1,12 @@
+'MLEST.CompositionArithmetic.InternalCat.identity_functor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.CompositionArithmetic.InternalCat.composite_functor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.CompositionArithmetic.InternalCat.comp_unique' depends on axioms: [propext]
+'MLEST.CompositionArithmetic.InternalCat.comp_associative' depends on axioms: [propext]
+'MLEST.CompositionArithmetic.InternalCat.category_collections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.CompositionArithmetic.InternalCat.unit_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.CompositionArithmetic.InternalCat.unit_rep' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.InternalCat.category_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.CompositionArithmetic.InternalCat.internal_cat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.exists_countable_frame_with_internal_cat' depends on axioms: [propext, Classical.choice, Quot.sound]

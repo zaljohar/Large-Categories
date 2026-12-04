@@ -1,0 +1,1287 @@
+MLEST/Specification.lean: OK
+MLEST/CompositionArithmetic.lean: OK
+MLEST/ShiftTransport.lean: OK
+MLEST/ShiftCertification.lean: OK
+MLEST/ArithmeticTransport.lean: OK
+MLEST/TwoLevelCertification.lean: OK
+MLEST/EnlargementWithCopy.lean: OK
+MLEST/AdvanceWithAgreement.lean: OK
+MLEST/NamedPreservation.lean: OK
+MLEST/MixedTable.lean: OK
+MLEST/TwoLevelCompletion.lean: OK
+MLEST/ReservoirHull.lean: OK
+MLEST/ReservoirMatching.lean: OK
+MLEST/FixedEnumeration.lean: OK
+MLEST/FiniteUniversalSeed.lean: OK
+MLEST/EnlargementWithRange.lean: OK
+MLEST/GroundStageChain.lean: OK
+MLEST/GroundReservoirMatching.lean: OK
+MLEST/GroundMixedTable.lean: OK
+MLEST/OrderHullShift.lean: OK
+MLEST/GroundArrays.lean: OK
+MLEST/OrderedCylinder.lean: OK
+MLEST/FiniteSupportShift.lean: OK
+MLEST/NestedLabels.lean: OK
+MLEST/AuxiliaryArrays.lean: OK
+MLEST/CountableAuxiliaryShift.lean: OK
+MLEST/AuxiliaryStageLaws.lean: OK
+MLEST/AuxiliaryAssignment.lean: OK
+MLEST/AuxiliaryUC.lean: OK
+MLEST/AuxiliaryInclusion.lean: OK
+MLEST/AuxiliaryOpenFormula.lean: OK
+MLEST/AuxiliaryFiniteSets.lean: OK
+MLEST/AuxiliarySchema.lean: OK
+MLEST/AuxiliaryQuery.lean: OK
+MLEST/AuxiliarySeparation.lean: OK
+MLEST/AuxiliaryUniformity.lean: OK
+MLEST/AuxiliaryInduction.lean: OK
+⚠ [2204/2236] Replayed MLEST.Specification
+warning: MLEST/Specification.lean: imports `Mathlib.ModelTheory.Satisfiability` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Specification.lean: imports `Mathlib.ModelTheory.Encoding` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Specification.lean: imports `Mathlib.ModelTheory.Ultraproducts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Specification.lean: imports `Mathlib.Order.Filter.Ultrafilter.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Specification.lean: imports `Mathlib.Data.Set.Countable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Specification.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Specification.lean: imports `Mathlib.Tactic.DeriveCountable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2205/2236] Ran MLEST.Specification:irArts
+warning: MLEST/Specification.lean: imports `Mathlib.ModelTheory.Satisfiability` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Specification.lean: imports `Mathlib.ModelTheory.Encoding` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Specification.lean: imports `Mathlib.ModelTheory.Ultraproducts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Specification.lean: imports `Mathlib.Order.Filter.Ultrafilter.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Specification.lean: imports `Mathlib.Data.Set.Countable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Specification.lean: imports `Mathlib.Data.Finset.Sort` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Specification.lean: imports `Mathlib.Tactic.DeriveCountable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2212/2236] Replayed MLEST.Pool
+warning: MLEST/Pool.lean:31:29: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at hx
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [2218/2236] Replayed MLEST.Reference
+warning: MLEST/Reference.lean: imports `Mathlib.ModelTheory.Satisfiability` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Reference.lean: imports `Mathlib.ModelTheory.Encoding` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Reference.lean:40:0: Definition `MLEST.Reference.structureOf` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: MLEST/Reference.lean:103:44: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [overwrite, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: MLEST/Reference.lean:120:44: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [overwrite, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: MLEST/Reference.lean:146:39: This simp argument is unused:
+  ht
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [mapFormula]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: MLEST/Reference.lean:299:34: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [overwrite, v, prm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: MLEST/Reference.lean:349:11: This simp argument is unused:
+  eQ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [aQ, uniformF_realize]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2219/2236] Ran MLEST.Reference:irArts
+warning: MLEST/Reference.lean: imports `Mathlib.ModelTheory.Satisfiability` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Reference.lean: imports `Mathlib.ModelTheory.Encoding` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2222/2236] Replayed MLEST.Countability
+warning: MLEST/Countability.lean: imports `Mathlib.Tactic.DeriveCountable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2223/2236] Ran MLEST.Countability:irArts
+warning: MLEST/Countability.lean: imports `Mathlib.Tactic.DeriveCountable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2224/2236] Replayed MLEST.Ultrapower
+warning: MLEST/Ultrapower.lean: imports `Mathlib.ModelTheory.Ultraproducts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Ultrapower.lean: imports `Mathlib.Order.Filter.Ultrafilter.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Ultrapower.lean:156:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: MLEST/Ultrapower.lean:157:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [2225/2236] Ran MLEST.Ultrapower:irArts
+warning: MLEST/Ultrapower.lean: imports `Mathlib.ModelTheory.Ultraproducts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MLEST/Ultrapower.lean: imports `Mathlib.Order.Filter.Ultrafilter.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2226/2236] Replayed MLEST.Elementary
+warning: MLEST/Elementary.lean:12:39: This simp argument is unused:
+  ht
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [mapFormula]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: MLEST/Elementary.lean:18:58: This simp argument is unused:
+  ht
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [mapFormula, MLEST.Formula.good]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: MLEST/Elementary.lean:72:17: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [2228/2236] Replayed MLEST.Enlargement
+warning: MLEST/Enlargement.lean:26:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: MLEST/Enlargement.lean:27:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: MLEST/Enlargement.lean:28:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: MLEST/Enlargement.lean:29:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: MLEST/Enlargement.lean:38:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: MLEST/Enlargement.lean:48:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: MLEST/Enlargement.lean:51:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: MLEST/Enlargement.lean:55:8: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: MLEST/Enlargement.lean:57:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: MLEST/Enlargement.lean:62:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: MLEST/Enlargement.lean:108:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MLEST/Enlargement.lean:108:15: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2230/2236] Replayed MLEST.Limit
+warning: MLEST/Limit.lean:14:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: MLEST/Limit.lean:15:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: MLEST/Limit.lean:17:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [2232/2236] Replayed MLEST.Soundness
+warning: MLEST/Soundness.lean:257:24: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hxy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: MLEST/Soundness.lean:271:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: MLEST/Soundness.lean:272:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Build completed successfully (2236 jobs).
+MLEST/ShiftCertification.lean:43:39: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [put, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MLEST/ShiftCertification.lean:57:68: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+MLEST/ShiftCertification.lean:57:68: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Formula.eval, ShiftFrame.mem1, ShiftFrame.auxEval, ShiftFrame.auxTerm_transport]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MLEST/ArithmeticTransport.lean:24:39: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [put, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MLEST/EnlargementWithCopy.lean:15:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithCopy.lean:16:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithCopy.lean:17:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithCopy.lean:18:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithCopy.lean:27:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithCopy.lean:37:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithCopy.lean:40:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithCopy.lean:44:8: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+MLEST/EnlargementWithCopy.lean:46:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithCopy.lean:51:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithCopy.lean:97:15: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+MLEST/EnlargementWithCopy.lean:97:15: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MLEST/NamedPreservation.lean:42:43: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [put, hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MLEST/NamedPreservation.lean:138:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/NamedPreservation.lean:139:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/NamedPreservation.lean:141:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/ReservoirHull.lean:40:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/ReservoirHull.lean:45:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/ReservoirHull.lean:48:44: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+MLEST/ReservoirHull.lean:50:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/ReservoirHull.lean:105:30: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+MLEST/ReservoirHull.lean:127:28: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+MLEST/ReservoirHull.lean:88:5: warning: Variable name `hlabels` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hlabels
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+MLEST/ReservoirHull.lean:122:49: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [overwrite, hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MLEST/ReservoirMatching.lean:68:18: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+MLEST/ReservoirMatching.lean:66:12: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [b, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MLEST/EnlargementWithRange.lean:14:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithRange.lean:15:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithRange.lean:16:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithRange.lean:17:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithRange.lean:26:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithRange.lean:36:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithRange.lean:39:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithRange.lean:43:8: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+MLEST/EnlargementWithRange.lean:45:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithRange.lean:50:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/EnlargementWithRange.lean:96:15: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+MLEST/EnlargementWithRange.lean:96:15: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MLEST/GroundReservoirMatching.lean:104:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/GroundReservoirMatching.lean:105:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/GroundReservoirMatching.lean:106:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/GroundArrays.lean:25:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/GroundArrays.lean:26:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/GroundArrays.lean:31:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/GroundArrays.lean:114:19: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+MLEST/GroundArrays.lean:114:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+MLEST/OrderedCylinder.lean:85:36: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+MLEST/OrderedCylinder.lean:89:37: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+MLEST/OrderedCylinder.lean:89:37: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decide_eq_false hi, iter]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MLEST/FiniteSupportShift.lean:142:23: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+MLEST/FiniteSupportShift.lean:187:8: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MLEST/NestedLabels.lean:37:12: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+MLEST/NestedLabels.lean:49:28: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+MLEST/NestedLabels.lean:49:39: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+MLEST/NestedLabels.lean:52:28: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+MLEST/NestedLabels.lean:52:39: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+MLEST/NestedLabels.lean:58:28: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+MLEST/NestedLabels.lean:58:39: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+MLEST/NestedLabels.lean:63:28: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+MLEST/NestedLabels.lean:63:39: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+MLEST/NestedLabels.lean:40:0: warning: automatically included section variable(s) unused in theorem `MLEST.Reference.NestedLabels.label_injective`:
+  hinj
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hinj in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MLEST/AuxiliaryArrays.lean:45:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryArrays.lean:187:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryArrays.lean:188:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/CountableAuxiliaryShift.lean:28:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/CountableAuxiliaryShift.lean:75:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/CountableAuxiliaryShift.lean:76:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/CountableAuxiliaryShift.lean:97:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/CountableAuxiliaryShift.lean:98:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/CountableAuxiliaryShift.lean:129:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/CountableAuxiliaryShift.lean:133:44: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+MLEST/CountableAuxiliaryShift.lean:136:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/CountableAuxiliaryShift.lean:161:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/CountableAuxiliaryShift.lean:162:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/CountableAuxiliaryShift.lean:164:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/CountableAuxiliaryShift.lean:166:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryStageLaws.lean:61:20: warning: This simp argument is unused:
+  equal
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [nested, atom, MLEST.Formula.belowLevel]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MLEST/AuxiliaryStageLaws.lean:63:27: warning: This simp argument is unused:
+  equal
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [nonemptyStage, atom, MLEST.Formula.belowLevel]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MLEST/AuxiliaryStageLaws.lean:69:24: warning: This simp argument is unused:
+  equal
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [codeSubset, atom, MLEST.Formula.belowLevel]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MLEST/AuxiliaryStageLaws.lean:276:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryStageLaws.lean:277:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryStageLaws.lean:291:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryStageLaws.lean:298:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryStageLaws.lean:322:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryStageLaws.lean:331:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryStageLaws.lean:336:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryStageLaws.lean:340:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryAssignment.lean:271:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryAssignment.lean:286:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryAssignment.lean:309:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryAssignment.lean:330:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryUC.lean:235:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryUC.lean:263:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryInclusion.lean:265:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryOpenFormula.lean:169:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryFiniteSets.lean:112:100: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [auxiliaryMembership, codeNode, atNode, labelNode, hq, Set.mem_insert_iff, or_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MLEST/AuxiliaryFiniteSets.lean:124:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryFiniteSets.lean:142:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryFiniteSets.lean:168:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliarySchema.lean:90:25: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+MLEST/AuxiliarySchema.lean:96:24: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+MLEST/AuxiliarySchema.lean:96:34: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+MLEST/AuxiliarySchema.lean:118:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliarySchema.lean:119:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryQuery.lean:78:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+MLEST/AuxiliarySeparation.lean:39:8: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [g, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MLEST/AuxiliarySeparation.lean:49:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliarySeparation.lean:52:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliarySeparation.lean:253:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliarySeparation.lean:255:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryUniformity.lean:299:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryUniformity.lean:301:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryUniformity.lean:352:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryUniformity.lean:354:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryInduction.lean:194:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryInduction.lean:205:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MLEST/AuxiliaryInduction.lean:207:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'MLEST.CompositionArithmetic.ShiftFrame.auxEval_transport' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.ShiftFrame.fixedComp_of_separation' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.ShiftFrame.uniformity_of_reservations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.CompositionArithmetic.ShiftFrame.uc2_of_fixedSubsetRep' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.ShiftFrame.uv2_of_inclusion' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.ShiftFrame.up2_of_inclusion' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.ShiftFrame.pair_transport' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.ShiftFrame.triple_transport' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.ShiftFrame.graph2_transport' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.ShiftFrame.graph3_transport' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.ShiftFrame.atLevel2_of_auxiliary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.CompositionArithmetic.ArithIso.formula_eval' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.ArithIso.comp_of_iso' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.ArithIso.ind_of_iso' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.ArithIso.z2_of_iso' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.standardArithmetic_Z2' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.hasZ2_of_arithmeticIso' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.ShiftFrame.twoLevel_of_auxiliary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+MLEST.CompositionArithmetic.ExpandedModelExists : Prop
+'MLEST.Reference.enlarge_stage_with_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.advance_with_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.map_eval_equiv' depends on axioms: [propext, Quot.sound]
+'MLEST.Reference.advance_named' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.named_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.extend_named_theory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.CompositionArithmetic.TwoLevelTheory.complete_named' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.CompositionArithmetic.TwoLevelTheory.complete_firstPowers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.CompositionArithmetic.ShiftFrame.mixedComp_correct' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.ShiftFrame.mixedTable_correct' depends on axioms: [propext, Quot.sound]
+'MLEST.CompositionArithmetic.ShiftFrame.table_from_mixed_range' depends on axioms: [propext, Quot.sound]
+'MLEST.Reference.exists_reservoir_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.reservoir_hull_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.ReservoirMatching.build_reserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.FixedEnumeration.fixed_set_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.FiniteUniversalSeed.seed_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.enlarge_stage_with_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.Copy.finite_extension_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.exists_ground_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.groundLink_all_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.ground_powersets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.freeSubset_not_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.freeSubset_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundReservoir.assign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.CompositionArithmetic.ShiftFrame.groundTable_eq' depends on axioms: [Quot.sound]
+'MLEST.Reference.exists_completed_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.all_ground_tables_reserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.all_ground_hulls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.exists_ground_composition_arrays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.OrderHull.Presentation.shift_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.OrderHull.Presentation.shiftEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.OrderHull.Presentation.shift_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.OrderHull.Presentation.shift_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.OrderHull.Presentation.shift_preserves_arity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.OrderedCylinder.exists_ordered_ultrafilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.OrderedCylinder.eventually_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.OrderedCylinder.coordinate_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.OrderedCylinder.support_tarski_vaught' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.OrderedCylinder.translate_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.OrderedCylinder.exists_elementary_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.NestedLabels.label_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.exists_groundArrayData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.code_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.enum_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.exists_auxiliary_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.shift_hull_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableShiftReduction.sat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableShiftReduction.all_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.exists_countable_shift_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.exists_countable_auxiliary_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.Reference.GroundArrayData.exists_countable_stage_diagram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.Reference.CountableStageDiagram.stageShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.first_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_assign_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_assign_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_assign_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_assign_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_assign_reserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.reservoir_represented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.exists_countable_extensional_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_finite_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_finite_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_enum_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_enum_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.fixed_code_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.fixedSubsetRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.frame_uc2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.exists_countable_frame_with_uc2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.Copy.lift_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.Copy.lift_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_universal_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_universal_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_power_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_power_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.inclusionClosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.frame_uv2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.frame_up2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.exists_countable_frame_with_uv_up_uc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.closeAll_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.auxValid_closeAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.transfer_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_finite_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_finite_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.stage_finite_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.stage_first_finite_sets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.Reference.CountableStageDiagram.frame_first_finite_sets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.Reference.CountableStageDiagram.frame_first_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.exists_countable_structural_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.abstractFormula_eval' depends on axioms: [propext, Quot.sound]
+'MLEST.Reference.schemaValid_abstract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.transfer_schema' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.StageQuery.compile_correct' depends on axioms: [propext, Quot.sound]
+'MLEST.Reference.StageQuery.unary_correct' depends on axioms: [propext, Quot.sound]
+'MLEST.Reference.StageQuery.finite_recode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.StageQuery.ground_hull_query' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_sepLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.lower_query_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.Reference.CountableStageDiagram.frame_auxSeparation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.frame_fixedComp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.frame_comp2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.exists_countable_frame_with_fixedComp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.StageQuery.eval_first' depends on axioms: [propext, Quot.sound]
+'MLEST.Reference.StageQuery.atStage_correct' depends on axioms: [propext, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_allUpLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_matchingLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.stage_all_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.stage_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.frame_reservations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.frame_uniformity2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.frame_atLevel2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.exists_countable_frame_all_level2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.NativeInduction.rename_correct' depends on axioms: [propext, Quot.sound]
+'MLEST.Reference.NativeInduction.indSchema_correct' depends on axioms: [propext, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_inductionLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.stage_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.frame_ind1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.exists_countable_frame_with_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Intermediate theorem dependency checks only; not certification of expanded consistency.

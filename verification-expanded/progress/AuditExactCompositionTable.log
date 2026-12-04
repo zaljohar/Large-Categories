@@ -1,0 +1,49 @@
+MLEST.Reference.MixedTableSyntax.Reading.compile_correct {A B Y : Type}
+  {F : MLEST.CompositionArithmetic.StageTableData A B} {m : MLEST.Membership Y}
+  {ρ : MLEST.Reference.MixedTableSyntax.P → Y} (R : MLEST.Reference.MixedTableSyntax.Reading F m ρ)
+  (p : MLEST.Reference.MixedTableSyntax.Query) (eu el : ℕ → ℕ) (hu : MLEST.Reference.MixedTableSyntax.GoodU eu)
+  (hl : MLEST.Reference.MixedTableSyntax.GoodL el) (v : ℕ → A) (w : ℕ → B) (q : ℕ → Y)
+  (hU : ∀ (n : ℕ), q (eu n) = R.upper (v n)) (hL : ∀ (n : ℕ), q (el n) = R.lower (w n)) :
+  MLEST.Formula.eval m q (MLEST.Reference.mapFormula ρ (MLEST.Reference.MixedTableSyntax.Query.compile eu el p)) ↔
+    MLEST.Reference.MixedTableSyntax.Query.eval F v w p
+MLEST.Reference.MixedTableSyntax.tableQuery_correct {A B : Type} (F : MLEST.CompositionArithmetic.StageTableData A B)
+  (z : A) (b : B) :
+  MLEST.Reference.MixedTableSyntax.Query.eval F (fun x => z) (fun x => b) MLEST.Reference.MixedTableSyntax.tableQuery ↔
+    z ∈ F.mixedTable
+MLEST.Reference.GroundArrayData.ground_tableLaw (G : MLEST.Reference.GroundArrayData) :
+  MLEST.Reference.SchemaValid G.auxiliaryMembership MLEST.Reference.MixedTableSyntax.tableLaw
+MLEST.Reference.CountableStageDiagram.frame_hasCompositionTable {G : MLEST.Reference.GroundArrayData}
+  (D : MLEST.Reference.CountableStageDiagram G) : MLEST.CompositionArithmetic.HasCompositionTable D.frame.membership
+MLEST.Reference.exists_countable_frame_with_composition_table :
+  ∃ A B,
+    ∃ (_ : Nonempty A) (_ : Nonempty B) (_ : Countable A) (_ : Countable B),
+      ∃ F,
+        MLEST.Ext F.membership 1 ∧
+          MLEST.AtLevel F.membership 2 ∧
+            MLEST.IndL1 F.membership ∧
+              MLEST.CompositionArithmetic.FirstFiniteSets F.membership ∧
+                MLEST.CompositionArithmetic.FirstPowersets F.membership ∧
+                  MLEST.CompositionArithmetic.FixedContainerComp F.membership ∧
+                    MLEST.CompositionArithmetic.HasCompositionTable F.membership
+MLEST.Reference.exists_countable_set_category_with_table :
+  ∃ A B,
+    ∃ (_ : Nonempty A) (_ : Nonempty B) (_ : Countable A) (_ : Countable B),
+      ∃ F,
+        MLEST.Ext F.membership 1 ∧
+          MLEST.AtLevel F.membership 2 ∧
+            MLEST.IndL1 F.membership ∧
+              MLEST.CompositionArithmetic.FirstFiniteSets F.membership ∧
+                MLEST.CompositionArithmetic.FirstPowersets F.membership ∧
+                  MLEST.CompositionArithmetic.FixedContainerComp F.membership ∧
+                    MLEST.CompositionArithmetic.HasCompositionTable F.membership ∧
+                      ∃ C, ∀ (a b : MLEST.CompositionArithmetic.LevelTwoSet F.membership), (a ⟶ b) = a.Hom b
+'MLEST.Reference.MixedTableSyntax.Reading.compile_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.MixedTableSyntax.tableQuery_correct' depends on axioms: [propext, Quot.sound]
+'MLEST.Reference.GroundArrayData.ground_tableLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.Reference.CountableStageDiagram.frame_hasCompositionTable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.Reference.exists_countable_frame_with_composition_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.Reference.exists_countable_set_category_with_table' depends on axioms: [propext, Classical.choice, Quot.sound]
