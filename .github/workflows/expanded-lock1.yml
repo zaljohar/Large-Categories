@@ -1,5 +1,9 @@
 name: MLEST expanded Lock 1 (sandboxed Comparator)
 on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -40,11 +44,18 @@ jobs:
           sha256sum -c corrected-expanded-source.sha256
       - name: Run expanded Lock 1
         run: bash scripts/check-expanded-lock1.sh
+
+      - name: Run expanded semantic audits
+        run: bash scripts/check-expanded-semantics.sh
+
       - name: Upload actual Lock 1 evidence (including failures)
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: MLEST-expanded-lock1-${{ github.run_id }}-${{ github.run_attempt }}
-          path: verification-expanded/lock1-rerun/
+          path: |
+            verification-expanded/lock1-rerun/
+            verification-expanded/semantic/
           if-no-files-found: warn
           retention-days: 14
+         
