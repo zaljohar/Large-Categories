@@ -1,0 +1,34 @@
+name: MLEST concrete cylinder checkpoint
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'MLEST/Internal*.lean'
+      - 'MLEST/AuxiliaryCompositionTable.lean'
+      - 'MLEST/MixedTable*.lean'
+      - 'AuditConcreteCylinders.lean'
+      - 'concrete-cylinder-source.sha256'
+      - 'scripts/check-concrete-cylinders.sh'
+      - '.github/workflows/check-concrete-cylinders.yml'
+permissions:
+  contents: read
+jobs:
+  concrete-cylinders:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: false
+      - name: Obtain Mathlib cache
+        run: lake exe cache get
+      - name: Check concrete cylinders and maps
+        run: bash scripts/check-concrete-cylinders.sh
+      - name: Upload checkpoint evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mlest-concrete-cylinder-evidence
+          path: verification-concrete-cylinders/
+          if-no-files-found: warn

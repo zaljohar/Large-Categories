@@ -1,0 +1,36 @@
+name: MLEST pair filler checkpoint
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'MLEST/Internal*.lean'
+      - 'MLEST/AuxiliaryCompositionTable.lean'
+      - 'MLEST/MixedTable*.lean'
+      - 'AuditPairFiller.lean'
+      - 'pair-filler-source.sha256'
+      - 'scripts/check-pair-filler.sh'
+      - 'scripts/check-cylinder-index-maps.py'
+      - 'scripts/check-pair-filler-mixed.py'
+      - '.github/workflows/check-pair-filler.yml'
+permissions:
+  contents: read
+jobs:
+  pair-filler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: false
+      - name: Obtain Mathlib cache
+        run: lake exe cache get
+      - name: Check represented pair filler existence and uniqueness
+        run: bash scripts/check-pair-filler.sh
+      - name: Upload checkpoint evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mlest-pair-filler-evidence
+          path: verification-pair-filler/
+          if-no-files-found: warn

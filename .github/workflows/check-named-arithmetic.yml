@@ -1,0 +1,35 @@
+name: MLEST named arithmetic checkpoint
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'MLEST/NamedStageShift.lean'
+      - 'MLEST/NamedArithmeticSeeds.lean'
+      - 'MLEST/ArithmeticClosedSchemas.lean'
+      - 'AuditNamedArithmetic.lean'
+      - 'named-arithmetic-source.sha256'
+      - 'scripts/check-named-arithmetic.sh'
+      - 'scripts/check-arithmetic-prefix.py'
+      - '.github/workflows/check-named-arithmetic.yml'
+permissions:
+  contents: read
+jobs:
+  named-arithmetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: false
+      - name: Obtain Mathlib cache
+        run: lake exe cache get
+      - name: Check named arithmetic intermediate results
+        run: bash scripts/check-named-arithmetic.sh
+      - name: Upload checkpoint evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mlest-named-arithmetic-evidence
+          path: verification-named-arithmetic/
+          if-no-files-found: warn

@@ -1,0 +1,34 @@
+name: MLEST exact composition table checkpoint
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'MLEST/MixedTableSyntax.lean'
+      - 'MLEST/MixedTableQuery.lean'
+      - 'MLEST/AuxiliaryCompositionTable.lean'
+      - 'AuditExactCompositionTable.lean'
+      - 'composition-table-source.sha256'
+      - 'scripts/check-exact-composition-table.sh'
+      - '.github/workflows/check-exact-composition-table.yml'
+permissions:
+  contents: read
+jobs:
+  exact-table-checkpoint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: false
+      - name: Obtain Mathlib cache
+        run: lake exe cache get
+      - name: Check exact table proof and dependencies
+        run: bash scripts/check-exact-composition-table.sh
+      - name: Upload checkpoint evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mlest-exact-table-checkpoint-evidence
+          path: verification-composition-table/
+          if-no-files-found: warn

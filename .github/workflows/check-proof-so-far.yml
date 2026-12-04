@@ -1,0 +1,40 @@
+name: MLEST intermediate proof checkpoint
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'MLEST/**/*.lean'
+      - 'MLEST.lean'
+      - 'AuditExpandedProgress.lean'
+      - 'AuditProofSoFar.lean'
+      - 'checkpoint-source.sha256'
+      - 'scripts/check-proof-so-far.sh'
+      - 'scripts/check-expanded-progress.sh'
+      - 'lakefile.toml'
+      - 'lake-manifest.json'
+      - 'lean-toolchain'
+      - '.github/workflows/check-proof-so-far.yml'
+permissions:
+  contents: read
+jobs:
+  intermediate-proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: false
+      - name: Obtain Mathlib cache
+        run: lake exe cache get
+      - name: Compile intermediate proof and inspect dependencies
+        run: bash scripts/check-proof-so-far.sh
+      - name: Upload intermediate evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mlest-intermediate-evidence
+          path: |
+            verification-checkpoint/
+            verification-expanded/progress-axioms.log
+          if-no-files-found: warn

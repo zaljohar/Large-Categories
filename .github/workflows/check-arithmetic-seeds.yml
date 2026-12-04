@@ -1,0 +1,32 @@
+name: MLEST arithmetic seed checkpoint
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'MLEST/*Arithmetic*.lean'
+      - 'AuditArithmeticSeeds.lean'
+      - 'arithmetic-seed-source.sha256'
+      - 'scripts/check-arithmetic-seeds.sh'
+      - '.github/workflows/check-arithmetic-seeds.yml'
+permissions:
+  contents: read
+jobs:
+  arithmetic-seeds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: false
+      - name: Obtain Mathlib cache
+        run: lake exe cache get
+      - name: Check arithmetic seed and conditional transport
+        run: bash scripts/check-arithmetic-seeds.sh
+      - name: Upload checkpoint evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mlest-arithmetic-seed-evidence
+          path: verification-arithmetic-seeds/
+          if-no-files-found: warn
