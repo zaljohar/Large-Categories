@@ -34,7 +34,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-We construct a model on one nonempty domain with relations \(\in_i\) for all positive integers \(i\). It satisfies separate extensionality, comprehension above level one in the preceding language, and adjacent uniformity with universal-set, powerset and collection clauses. Its first-membership natural objects satisfy Peano arithmetic under relational definitions of the operations. A designated second-membership code supports impredicative second-order arithmetic over all subsets of its number domain represented at that membership level. The same model has an exact table for composition of coded functors. This table and a fixed-container comprehension scheme yield an internal category of all category codes and internal categories of represented functors and cylinder transformations. The construction starts with a countable two-level model obtained from elementary extensions, countable families of subsets and a coordinate shift on a finite-support ultrapower. An ultraproduct assembles the higher levels while retaining the designated arithmetic witnesses. We also prove soundness for an explicit membership-only reference calculus and nonderivability of falsity in that calculus. The construction and the stated endpoints are formalized in Lean.
+We construct a model of Expanded Multi-Level Extension Set Theory on one nonempty domain with relations \(\in_i\) for all positive integers \(i\). It satisfies separate extensionality, comprehension above level one in the preceding language, and adjacent uniformity with universal-set, powerset and collection clauses. Its first-membership natural objects satisfy Peano arithmetic under relational definitions of the operations. A designated second-membership code supports impredicative second-order arithmetic over all subsets of its number domain represented at that membership level. The same model has an exact table for composition of coded functors. This table and a fixed-container comprehension scheme yield an internal category of all category codes and internal categories of represented functors and cylinder transformations. The construction starts with a countable two-level model obtained from elementary extensions, countable families of subsets and a coordinate shift on a finite-support ultrapower. An ultraproduct assembles the higher levels while retaining the designated arithmetic witnesses. We also prove soundness for an explicit membership-only reference calculus and nonderivability of falsity in that calculus. The construction and the stated endpoints are formalized in Lean.
 
 \textbf{Keywords.} Adjacent membership, comprehension, ultrapowers, second-order arithmetic, coded categories, formal verification.
 
@@ -49,46 +49,102 @@ The adjacent membership theory considered here places every binary membership re
 
 The additional exact composition table is also global. Fixed-container comprehension alone permits reading named graphs, but the defining query for this table ranges over functors and their varying graph fields. The countable array below reserves the entire result of the query before passing to the shifted model. The same array reserves the arithmetic interpretations. This permits the global table and the full internal arithmetic schemes to hold simultaneously with collection. Throughout, sets of codes and operations on them are distinguished from the codes and graph representations whose existence is being asserted.
 
-\section{Language and statements}\label{language-and-statements}
+\section{The axiomatic system of Expanded MLEST}\label{language-and-statements}
 
-All structures have nonempty domains. For a common domain \(A\) write \(E_{i}(a) = \{x \in A : x \in_{i} a\}\). This is external notation for an extension. The language \(L_{d}\) has equality and the binary symbols \(\in_{1},\ldots,\in_{d}\). Terms are variables or literal parameters from \(A\). Formulas are finite first-order expressions with lexical binding. In the formal syntax, unary realization at \(x\) starts by assigning \(x\) to each variable and updates the assignment at each binder. This convention treats every free variable as the distinguished argument. A particular instance with additional free parameters is obtained using literal constants. Thus the schemes below have arbitrary finite parameters.
+We call the theory studied here \emph{Expanded Multi-Level Extension Set Theory}, and denote it by \(\mathsf{MLEST}^{+}\). Its axiom groups are summarized by
+\[
+\boxed{\begin{aligned}
+\mathsf{MLEST}^{+}={}&\mathsf{MLEST}+UV+UP+UC\\
+ &+L_1\text{-Induction}\\
+ &+\text{First Finite Sets}+\text{First Powersets}\\
+ &+\text{Fixed-container Comprehension}\\
+ &+\text{Global Composition Table }\Gamma\\
+ &+\text{First PA}+\text{Internal }Z_2.
+\end{aligned}}
+\]
+Here \(\mathsf{MLEST}\) denotes axioms (1)--(3) below (with adjacent uniformity), and \(T\) denotes axioms (1)--(7). Axioms (8)--(13) complete the expanded theory. Axioms (11)--(13) are specified in Sections~\ref{coding-and-the-exact-table} and~\ref{two-arithmetic-interpretations} using the indicated graph and arithmetic definitions.
 
-For \(n \ge 2\) put \(U_{n}(a) \iff E_{n-1}(a) = E_{n}(a)\). The base theory \(T\) consists of the following laws.
+\paragraph{Language and notation.}
+All structures have nonempty domains. For a common domain \(A\) write \(E_i(a)=\{x\in A:x\in_i a\}\). This is external notation for an extension. The language \(L_d\) has equality and the binary symbols \(\in_1,\ldots,\in_d\). Terms are variables or literal parameters from \(A\). Formulas are finite first-order expressions with lexical binding. In the formal syntax, unary realization at \(x\) starts by assigning \(x\) to each variable and updates the assignment at each binder. This convention treats every free variable as the distinguished argument. A particular instance with additional free parameters is obtained using literal constants. Thus the schemes below have arbitrary finite parameters. For \(n\ge2\) define
+\[
+U_n(a)\iff E_{n-1}(a)=E_n(a)
+\iff \forall x\,(x\in_{n-1}a\leftrightarrow x\in_n a).
+\]
+Write \(x\subseteq_i a\) for \(E_i(x)\subseteq E_i(a)\).
 
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\tightlist
-\item
-  For every \(i \ge 1, a \mapsto E_{i}(a)\) is injective.
-\item
-  For every \(n \ge 2\) and unary \(L_{n-1}\) formula \(\phi\) with parameters, there is \(a\) with \(E_{n}(a) = \{x : \phi (x)\}\).
-\item
-  For such a formula with all literal parameters \(U_{n}\), if \(a\) represents it and \(a \notin_{n} a\), then \(U_{n}(a)\).
-\item
-  There is \(v\) with \(E_{n-1}(v) = A\) and \(U_{n}(v)\).
-\item
-  If \(U_{n}(a)\) then some \(p\) satisfies \(U_{n}(p)\) and \(E_{n-1}(p) = \{x : E_{n-1}(x) \subseteq E_{n-1}(a)\}\).
-\item
-  For every \(a\), if \(E_{n}(a) \subseteq \{x : U_{n}(x)\}\), then \(U_{n}(a)\).
-\item
-  Induction on the first natural objects holds for every unary \(L_{1}\) formula with parameters, as defined below.
-\end{enumerate}
+\paragraph{Base axioms.} The following schemes are understood with universal closure over their parameters. A representing variable is chosen fresh.
 
-Write \(Z(a)\) if \(E_{1}(a) = \varnothing\), and \(S(a, b)\) if \(E_{1}(b) = E_{1}(a) \cup \{a\}\). An object \(a\) is transitive if \(y \in_{1} a\) implies \(E_{1}(y) \subseteq E_{1}(a)\). An ordinal in this paper is a transitive \(a\) whose members are transitive and irreflexive and comparable under equality or \(\in_{1}\) in one direction or the other. Every nonempty represented first-level subextension of \(E_{1}(a)\) must have a member with no predecessor in that subextension. The predicate \(N_{1}(a)\) requires that \(a\) be such an ordinal and that each of \(a\) and its members be zero or a successor. For \(L_{1}\) induction, if \(\phi\) holds at a zero and passes from each \(a\) with \(N_{1}(a)\) to every \(b\) with \(S(a, b)\), it holds at every \(a\) with \(N_{1}(a)\).
+\textbf{(1) Extensionality.} For every \(i\ge1\),
+\[
+\forall a,b\,\bigl(\forall x\,(x\in_i a\leftrightarrow x\in_i b)\to a=b\bigr).
+\]
+\textbf{(2) Comprehension.} For every \(n\ge2\) and unary \(L_{n-1}\)-formula \(\phi(x,\vec p)\),
+\[
+\exists a\,\forall x\,(x\in_n a\leftrightarrow\phi(x,\vec p)).
+\]
+\textbf{(3) Adjacent Uniformity.} For every \(n\ge2\) and unary \(L_{n-1}\)-formula \(\phi(x,p_1,\ldots,p_k)\),
+\[
+\begin{aligned}
+\forall a,\vec p\,\bigl[&\bigwedge_{j=1}^{k} U_n(p_j)\land a\notin_n a\\
+ &\land\forall x\,(x\in_n a\leftrightarrow\phi(x,\vec p))\ \to\ U_n(a)\bigr].
+\end{aligned}
+\]
+Here the condition on the parameters abbreviates a finite conjunction, which is true when there are no parameters.
 
-We use three additional existence requirements before specifying arithmetic and categories:
+\paragraph{Uniformity extensions.} The next three axioms hold for every \(n\ge2\).
 
-\begin{itemize}
-\tightlist
-\item
-  Every finite list has a first-level representative for its underlying set. In particular all singletons and unordered pairs are represented.
-\item
-  For every \(a\), there is \(p\) with \(E_{1}(p) = \{x : E_{1}(x) \subseteq E_{1}(a)\}\).
-\item
-  At level two we admit comprehension for formulas built from equality, arbitrary \(\in_{1}\) atoms, and atoms \(t \in_{2} c\) where \(c\) is a literal parameter. Quantifiers over the common domain are permitted. We call this \emph{fixed-container comprehension}.
-\end{itemize}
+\textbf{(4) Uniform Universal Set (\(UV_n\)).}
+\[
+\exists v\,\bigl(U_n(v)\land \forall x\,x\in_{n-1}v\bigr).
+\]
+\textbf{(5) Uniform Powerset (\(UP_n\)).}
+\[
+\forall a\,\bigl[U_n(a)\to\exists p\,(U_n(p)\land
+\forall x\,(x\in_{n-1}p\leftrightarrow x\subseteq_{n-1}a))\bigr].
+\]
+\textbf{(6) Uniform Collection (\(UC_n\)).}
+\[
+\forall a\,\bigl[\forall x\,(x\in_n a\to U_n(x))\to U_n(a)\bigr].
+\]
+\textbf{(7) First-language Induction.} Write \(Z(a)\) if \(E_1(a)=\varnothing\), and \(S(a,b)\) if \(E_1(b)=E_1(a)\cup\{a\}\). An object \(a\) is transitive if \(y\in_1 a\) implies \(E_1(y)\subseteq E_1(a)\). An ordinal in this paper is a transitive \(a\) whose members are transitive and irreflexive and comparable under equality or \(\in_1\) in one direction or the other. Every nonempty represented first-level subextension of \(E_1(a)\) must have a member with no predecessor in that subextension. The predicate \(N_1(a)\) requires that \(a\) be such an ordinal and that each of \(a\) and its members be zero or a successor.
 
-This paper uses classical model theory (Chang and Keisler \cite{chang-keisler}, Łoś \cite{los}). The first two requirements are first finite sets and first powersets. The second uses represented first-level subsets. The third permits quantifying a potential member of a second-level container, while the container itself is held fixed throughout the formula.
+For every unary \(L_1\)-formula \(\phi(x,\vec p)\), with universal closure over \(\vec p\),
+\[
+\begin{aligned}
+\forall z\,\bigl[&Z(z)\land\phi(z,\vec p)\\ &\land{}
+\forall a,b\,(N_1(a)\land S(a,b)\land\phi(a,\vec p)\to\phi(b,\vec p))\\
+&\to\forall a\,(N_1(a)\to\phi(a,\vec p))\bigr].
+\end{aligned}
+\]
+
+\paragraph{Further axioms of the expanded theory.}\mbox{}\par
+
+\textbf{(8) First Finite Sets.} The empty first extension exists, \(\exists b\,\forall x\,x\notin_1 b\). For every positive integer \(k\),
+\[
+\forall a_1,\ldots,a_k\,\exists b\,\forall x\,
+\bigl(x\in_1 b\leftrightarrow (x=a_1\lor\cdots\lor x=a_k)\bigr).
+\]
+In particular all singletons and unordered pairs are represented.
+
+\textbf{(9) First Powersets.}
+\[
+\forall a\,\exists p\,\forall x\,(x\in_1 p\leftrightarrow x\subseteq_1 a).
+\]
+This concerns all represented first-level subsets.
+
+\textbf{(10) Fixed-container Comprehension.} For every unary formula \(\phi(x,\vec p)\) built from equality, arbitrary \(\in_1\)-atoms and atoms \(t\in_2 c\) with \(c\) a literal parameter, the following scheme holds:
+\[
+\exists b\,\forall x\,(x\in_2 b\leftrightarrow\phi(x,\vec p)).
+\]
+Quantifiers over the common domain are permitted. Every second-membership container position in the defining formula must be occupied by a fixed parameter. The scheme is universally closed over those parameter positions after the admissible defining formula has been specified.
+
+\textbf{(11) Global Composition Table.} There is a code \(\Gamma\) whose second extension consists exactly of the triples of coded functors \([f,g,h]\) with \(h=g\circ f\). Section~\ref{coding-and-the-exact-table} gives the exact predicate and axiom.
+
+\textbf{(12) First PA.} The full domain of first natural objects, with zero, successor and the first-language graph definitions of addition and multiplication, satisfies Peano arithmetic with its full arithmetic induction scheme.
+
+\textbf{(13) Internal \(Z_2\).} A designated second-level number code and exact arithmetic graphs support full second-order arithmetic, with set quantification over all represented second-level subsets of that number domain. Section~\ref{two-arithmetic-interpretations} specifies both arithmetic axioms and the shared witnesses for their schemes.
+
+This paper uses classical model theory (Chang and Keisler \cite{chang-keisler}, Łoś \cite{los}).
 
 \subsection{Coding and the exact table}\label{coding-and-the-exact-table}
 
@@ -96,17 +152,17 @@ Let \([x, y]\) denote the first-level Kuratowski pair \(\{\{x\}, \{x, y\}\}\), w
 
 A category code is the record \([O, [M, [s, [t, [e, k]]]]]\). The objects and arrows are \(E_{2}(O)\) and \(E_{2}(M)\). The category and functor laws have the usual mathematical meaning (Mac Lane \cite{mac-lane}). The maps \(s, t\) from arrows to objects and \(e\) from objects to arrows have exact graphs. The code \(k\) has only triples \([g, f, h]\) with \(t(f) = s(g)\) and \(g, f, h\) arrows. There is exactly one output \(h\) for each composable pair. Its source is \(s(f)\) and target is \(t(g)\). Identities have the two prescribed endpoints and satisfy both unit equations. Associativity identifies the two outputs of the two parenthesizations on a composable triple. These are the laws defining \(\operatorname{Cat}_2\). A functor code is \([C, [D, [u, v]]]\) with category codes \(C, D\) and exact graphs on their objects and arrows. These maps preserve source, target, identity and composition. Write \(\operatorname{Fun}_2\) for this predicate.
 
-For three codes \(f, g, h\), write \(\operatorname{Comp}_2(f, g, h)\) if each is a functor code, the codomain of \(f\) is the domain of \(g\), the endpoints of \(h\) are those of the composite, and both graph fields of \(h\) satisfy the pointwise composite equation. For example its object map sends \(x\) to \(z\) exactly when there is \(y\) such that the object map of \(f\) sends \(x\) to \(y\) and that of \(g\) sends \(y\) to \(z\). We require a code \(\Gamma\) with
+For three codes \(f, g, h\), write \(\operatorname{Comp}_2(f, g, h)\) if each is a functor code, the codomain of \(f\) is the domain of \(g\), the endpoints of \(h\) are those of the composite, and both graph fields of \(h\) satisfy the pointwise composite equation. For example its object map sends \(x\) to \(z\) exactly when there is \(y\) such that the object map of \(f\) sends \(x\) to \(y\) and that of \(g\) sends \(y\) to \(z\). Axiom (11) is the following sentence:
 
 \[
-z \in_{2} \Gamma \iff \exists f, g, h (z = [f, g, h] \land \operatorname{Comp}_2(f, g, h)).
+\exists\Gamma\,\forall z\,\bigl(z\in_2\Gamma\leftrightarrow\exists f,g,h\,(z=[f,g,h]\land\operatorname{Comp}_2(f,g,h))\bigr).
 \]
 
 The order of the arguments of \(\operatorname{Comp}_2\) is the order of application. The composition field of a category uses the order \([g, f, h]\) for \(h = g \circ f\).
 
 \subsection{Two arithmetic interpretations}\label{two-arithmetic-interpretations}
 
-On the full domain \(N_{1}\), addition is the ternary relation saying that \(E_{1}(c)\) admits an exact first-level graph bijection onto the disjoint union of \(E_{1}(a)\) and \(E_{1}(b)\) with tags given by first zero and its successor. Multiplication uses the product coded by first-level pairs. A first-level graph uses \(\in_{1}\) where a second-level graph would use \(\in_{2}\). Exactness requires graph members to be typed pairs, unique outputs everywhere on the domain, and unique inputs everywhere on the codomain. The required arithmetic record gives a zero in \(N_{1}\), operations on \(N_{1}\) whose graphs agree exactly with the restricted relations \(S\), sum and product, and the arithmetic axioms and induction specified next.
+For axiom (12), on the full domain \(N_{1}\), addition is the ternary relation saying that \(E_{1}(c)\) admits an exact first-level graph bijection onto the disjoint union of \(E_{1}(a)\) and \(E_{1}(b)\) with tags given by first zero and its successor. Multiplication uses the product coded by first-level pairs. A first-level graph uses \(\in_{1}\) where a second-level graph would use \(\in_{2}\). Exactness requires graph members to be typed pairs, unique outputs everywhere on the domain, and unique inputs everywhere on the codomain. The required arithmetic record gives a zero in \(N_{1}\), operations on \(N_{1}\) whose graphs agree exactly with the restricted relations \(S\), sum and product, and the arithmetic axioms and induction specified next.
 
 For the usual second-order arithmetic setting see Simpson \cite{simpson}. The arithmetic language has number terms made from variables, zero, successor, addition and multiplication. Its formulas have number equality, number-to-set membership, negation, conjunction, and quantifiers over each sort. Other connectives are abbreviations. Number and set valuations are updated independently. The base axioms are injectivity of successor, exclusion of zero from its range, existence of a predecessor for each nonzero number, and
 
@@ -116,7 +172,7 @@ a + 0 = a,\quad a + S(b) = S(a + b),\quad a \cdot 0 = 0,\quad a \cdot S(b) = (a 
 
 Induction is the formula scheme with arbitrary valuations of the other variables. For the first arithmetic record the Lean evaluator gives the set sort a single element and interprets membership as false. Erasing set quantifiers and replacing these atoms by falsity reduces each instance to a number-language instance. Conversely each number-language instance is already included. This explains the use of the shared evaluator in the first PA requirement.
 
-The second interpretation has a number code \(c_{N}\) with number domain \(E_{2}(c_{N})\). Every element of this domain satisfies \(N_{1}\). The designated zero is first zero, and the designated successor satisfies \(S\) there. Exact second-level pair and triple codes represent successor, addition and multiplication on this domain. There are no non-pair or non-triple members of the respective graph containers. The set domain is
+For axiom (13), the second interpretation has a number code \(c_{N}\) with number domain \(E_{2}(c_{N})\). Every element of this domain satisfies \(N_{1}\). The designated zero is first zero, and the designated successor satisfies \(S\) there. Exact second-level pair and triple codes represent successor, addition and multiplication on this domain. There are no non-pair or non-triple members of the respective graph containers. The set domain is
 
 \[
 \mathcal{S} = \{a \in A : E_{2}(a) \subseteq E_{2}(c_{N})\},
@@ -128,7 +184,7 @@ with its inherited \(\in_{2}\) incidence. We require nonemptiness, the arithmeti
 \exists c \in \mathcal{S}\;\forall n \in E_2(c_N)\;(n\in_2 c\leftrightarrow\phi(n,\bar a,\bar X))
 \]
 
-for every formula including those with bound set variables. This is the internal \(Z_{2}\) requirement. Its set quantifiers range over \(\mathcal{S}\). The first PA domain is all of \(N_{1}\); the second number domain is specified by a code and is required to be contained in \(N_{1}\).
+for every formula including those with bound set variables. This is the internal \(Z_{2}\) requirement. One tuple of five witnesses (the number code, zero and the three operation graph codes) is shared by the base axioms and every induction and comprehension instance. The set quantifiers of the arithmetic interpretation range over \(\mathcal{S}\). The first PA domain is all of \(N_{1}\); the second number domain is specified by a code and is required to be contained in \(N_{1}\).
 
 \subsection{Results}\label{results}
 
@@ -137,12 +193,14 @@ There is a countable nonempty two-level model satisfying the level-one and level
 \end{theorem}
 
 \begin{theorem}
-There is one nonempty model satisfying \(T\) at all positive levels and every extra requirement of Theorem 1. On the same domain there is a code for the category whose objects and arrows are exactly \(\operatorname{Cat}_2\) and \(\operatorname{Fun}_2\), respectively. If \(K\) is its record and \(O\) is its object container, then \(K\in_2 O\). For each pair \(C, D\) of category codes there is also a category whose objects are exactly the represented functors \(C\to D\) and whose arrows are exactly the represented functors \(C\times[1]\to D\), using the interval products specified below. The arrow operations are endpoint restriction, projection and triangle composition.
+There is a nonempty model of \(\mathsf{MLEST}^{+}\) satisfying all thirteen axiom groups. On its domain there is a code for a category whose objects and arrows are exactly \(\operatorname{Cat}_2\) and \(\operatorname{Fun}_2\), respectively. If \(K\) is its record and \(O\) is its object container, then \(K\in_2 O\). For each pair \(C, D\) of category codes there is also a category whose objects are exactly the represented functors \(C\to D\) and whose arrows are exactly the represented functors \(C\times[1]\to D\), using the interval products specified below. The arrow operations are endpoint restriction, projection and triangle composition.
 \end{theorem}
 
 \begin{theorem}
 Falsity has no closed derivation from the membership-only expanded reference axiom scheme in the classical calculus of Section 6.
 \end{theorem}
+
+\paragraph{Relative consistency.} The construction and soundness argument can be carried out in ZFC for the membership-only reference theory \(R\) of Section~6. They give the metatheoretic implication that if ZFC is consistent, then \(R\) is consistent. The Lean endpoint proves nonderivability of falsity in the specified calculus for \(R\). This reference presentation uses existential closures of finite conjunctions of the expanded laws, as explained in Section~6.
 
 \section{Countable stages and reservoirs}\label{countable-stages-and-reservoirs}
 
@@ -322,7 +380,7 @@ The companion development \cite{companion} provides a second presentation of the
   The category of categories is in \path{InternalCategoryOfCategories}. The final cylinder construction is in \path{InternalCylinderTripleFiller}. The resulting category assertion appears in \path{FinalExpandedModel}. \path{FinalExpandedSoundnessCore} specifies the theory and calculus, proves soundness and derives nonderivability.
 \end{itemize}
 
-The development uses Lean \cite{lean4} and Mathlib \cite{mathlib}. The four endpoint constants in the namespace \path{MLEST.Reference.FinalExpanded} are \path{two_level_exists}, \path{expanded_model_exists}, \path{expanded_model_with_categories}, and \path{expanded_reference_consistent}. They were built with Lean 4.36.0 and the pinned Mathlib manifest. The final trust-zero axiom reports list only propositional extensionality, classical choice and quotient soundness. Paranoid replay and the con-leche, con-ron, NanoDa and lean4lean checks accepted the checked proof exports. A separately compiled statement fixture for \path{expanded_model_exists} passed the sandboxed Comparator with the same pinned toolchain in GitHub Actions run 47240197435, attempt 1. The comparator scope is that model-existence theorem. The other endpoints have the build and replay evidence just described. The local evidence checks cover syntax, fidelity, schemas, simultaneous model construction, induction, dependencies and soundness. Independent semantic certification of those seven audit groups remains open.
+The development uses Lean \cite{lean4} and Mathlib \cite{mathlib}. The four endpoint constants in the namespace \path{MLEST.Reference.FinalExpanded} are \path{two_level_exists}, \path{expanded_model_exists}, \path{expanded_model_with_categories}, and \path{expanded_reference_consistent}. They were built with Lean 4.36.0 and the pinned Mathlib manifest. The final trust-zero axiom reports list only propositional extensionality, classical choice and quotient soundness. Paranoid replay and the con-leche, con-ron, NanoDa and lean4lean checks accepted the checked proof exports. A separately compiled statement fixture for \path{expanded_model_exists} passed the sandboxed Comparator with the same pinned toolchain in GitHub Actions run 47240197435, attempt 1. The comparator scope is that model-existence theorem. The other endpoints have the build and replay evidence just described. The local semantic evidence procedure also reported success. It covers syntax, fidelity, schemas, simultaneous model construction, induction, dependencies and soundness. Independent semantic certification of those seven audit groups remains open.
 
 To reproduce the endpoint build and axiom reports, run the following with the pinned toolchain.
 
@@ -337,7 +395,7 @@ The companion source includes the kernel replay, semantic evidence and export ch
 
 The construction presented in this paper provides an alternative approach to the set-theoretic foundations of large category theory. Its distinguishing feature is the coexistence of multiple extensional membership relations on a single universe of objects, with comprehension proceeding between successive membership levels. For example, the formula \(x\notin_2 x\) lies outside fixed-container comprehension because its second-level container position is a variable. The self-objecthood assertion concerns the second-level object container of the category record.
 
-The results establish the simultaneous existence of a common universal object, first PA, internal \(Z_2\) over represented subsets, an exact global composition table for represented functors, and the coded categories of Theorem 2. The formal endpoints use the usual Lean foundations and introduce no large-cardinal axiom.
+The results establish the simultaneous existence of a common universal object, first PA, internal \(Z_2\) over represented subsets, an exact global composition table for represented functors, and the coded categories of Theorem 2.
 
 McLarty's obstruction \cite{mclarty1992} concerns cartesian closedness in NF under his conditions on the coding of functions. Feferman \cite{feferman2011} notes that the argument also applies to his enriched system \(\mathrm{NFU}_P\). In the present construction, an internal functor category supplies represented functors, cylinder transformations and their category operations. An exponential would require a categorical product and a represented evaluation morphism satisfying the exponential universal property for the specified morphisms. These further claims remain open here.
 
