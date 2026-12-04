@@ -45,6 +45,9 @@ jobs:
       - name: Run expanded Lock 1
         run: bash scripts/check-expanded-lock1.sh
 
+      - name: Build expanded semantic audit dependencies
+        run: lake build MLEST.FinalExpandedSoundness
+
       - name: Run expanded semantic audits
         run: bash scripts/check-expanded-semantics.sh
 
