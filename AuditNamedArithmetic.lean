@@ -1,0 +1,16 @@
+import MLEST.NamedArithmeticSeeds
+import MLEST.ArithmeticClosedSchemas
+#check MLEST.Reference.exists_named_arithmetic_categorical_diagram
+#print axioms MLEST.OrderedCylinder.point_tuple_realize
+#print axioms MLEST.OrderedCylinder.point_tuple_sat
+#print axioms MLEST.Reference.GroundArrayData.exists_named_stage_diagram
+#print axioms MLEST.Reference.NamedStageDiagram.arith_code_at
+#print axioms MLEST.Reference.NamedStageDiagram.arith_zero_at
+#print axioms MLEST.Reference.NamedStageDiagram.arith_zero_in
+#print axioms MLEST.Reference.NamedStageDiagram.lower_named_represented
+#print axioms MLEST.Reference.exists_named_arithmetic_categorical_diagram
+#print axioms MLEST.CompositionArithmetic.ArithmeticRelational.eval_agree_width
+#print axioms MLEST.CompositionArithmetic.ArithmeticRelational.closeRel_correct
+#print axioms MLEST.CompositionArithmetic.ArithmeticRelational.indQ_correct
+#print axioms MLEST.CompositionArithmetic.ArithmeticRelational.closed_comprehension_iff
+#print axioms MLEST.CompositionArithmetic.ArithmeticRelational.closed_induction_iff

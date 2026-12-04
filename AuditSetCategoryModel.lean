@@ -1,0 +1,5 @@
+import MLEST.SetCategoryModel
+
+#check MLEST.CompositionArithmetic.exists_countable_level_two_set_category
+#print axioms MLEST.ProofSoFar.model_exists
+#print axioms MLEST.CompositionArithmetic.exists_countable_level_two_set_category

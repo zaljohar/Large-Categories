@@ -1,0 +1,14 @@
+import MLEST.AuxiliaryCompositionTable
+
+#check MLEST.Reference.MixedTableSyntax.Reading.compile_correct
+#check MLEST.Reference.MixedTableSyntax.tableQuery_correct
+#check MLEST.Reference.GroundArrayData.ground_tableLaw
+#check MLEST.Reference.CountableStageDiagram.frame_hasCompositionTable
+#check MLEST.Reference.exists_countable_frame_with_composition_table
+#check MLEST.Reference.exists_countable_set_category_with_table
+#print axioms MLEST.Reference.MixedTableSyntax.Reading.compile_correct
+#print axioms MLEST.Reference.MixedTableSyntax.tableQuery_correct
+#print axioms MLEST.Reference.GroundArrayData.ground_tableLaw
+#print axioms MLEST.Reference.CountableStageDiagram.frame_hasCompositionTable
+#print axioms MLEST.Reference.exists_countable_frame_with_composition_table
+#print axioms MLEST.Reference.exists_countable_set_category_with_table

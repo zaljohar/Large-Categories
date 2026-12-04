@@ -1,0 +1,21 @@
+import MLEST.InternalCylinderSlices
+#check MLEST.CompositionArithmetic.InternalCat.represented_cylinder
+#check MLEST.CompositionArithmetic.InternalCat.represented_cylinder_map
+#check MLEST.CompositionArithmetic.InternalCat.projection_after_slice
+#print axioms MLEST.CompositionArithmetic.InternalCat.product_comp_rep
+#print axioms MLEST.CompositionArithmetic.InternalCat.ProductPresentation.laws
+#print axioms MLEST.CompositionArithmetic.InternalCat.represented_category_product
+#print axioms MLEST.CompositionArithmetic.InternalCat.fresh_finite_label
+#print axioms MLEST.CompositionArithmetic.InternalCat.exists_fin_labels
+#print axioms MLEST.CompositionArithmetic.InternalCat.finite_image_rep
+#print axioms MLEST.CompositionArithmetic.InternalCat.finite_map
+#print axioms MLEST.CompositionArithmetic.InternalCat.IntervalPresentation.laws
+#print axioms MLEST.CompositionArithmetic.InternalCat.interval_category_fields
+#print axioms MLEST.CompositionArithmetic.InternalCat.interval_functor
+#print axioms MLEST.CompositionArithmetic.InternalCat.represented_product_functor
+#print axioms MLEST.CompositionArithmetic.InternalCat.represented_interval_category
+#print axioms MLEST.CompositionArithmetic.InternalCat.represented_cylinder
+#print axioms MLEST.CompositionArithmetic.InternalCat.represented_cylinder_map
+#print axioms MLEST.CompositionArithmetic.InternalCat.product_projection_functor
+#print axioms MLEST.CompositionArithmetic.InternalCat.product_slice_functor
+#print axioms MLEST.CompositionArithmetic.InternalCat.projection_after_slice

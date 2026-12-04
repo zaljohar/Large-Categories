@@ -1,0 +1,20 @@
+import MLEST.InternalCylinderFillerUniqueness
+#check MLEST.CompositionArithmetic.InternalCat.concrete_face_geometry
+#check MLEST.CompositionArithmetic.InternalCat.ConcreteCylinderSystem.two_filler_unique
+#check MLEST.CompositionArithmetic.InternalCat.ConcreteCylinderSystem.pair_filler_at_most_one
+#print axioms MLEST.CompositionArithmetic.InternalCat.LabelAxis.of_pointwise
+#print axioms MLEST.CompositionArithmetic.InternalCat.LabelAxis.compose_iff
+#print axioms MLEST.CompositionArithmetic.InternalCat.IndexedFunctor.compose
+#print axioms MLEST.CompositionArithmetic.InternalCat.IndexedFunctor.code_eq
+#print axioms MLEST.CompositionArithmetic.InternalCat.IndexedFunctor.comp_to
+#print axioms MLEST.CompositionArithmetic.InternalCat.IndexedFunctor.face_agree
+#print axioms MLEST.CompositionArithmetic.InternalCat.ConcreteCylinder.exists_cylinder
+#print axioms MLEST.CompositionArithmetic.InternalCat.ConcreteCylinder.map_exists
+#print axioms MLEST.CompositionArithmetic.InternalCat.ConcreteCylinder.slice_exists
+#print axioms MLEST.CompositionArithmetic.InternalCat.ConcreteCylinder.projection_exists
+#print axioms MLEST.CompositionArithmetic.InternalCat.ConcreteCylinderSystem.exists_system
+#print axioms MLEST.CompositionArithmetic.InternalCat.ConcreteCylinderSystem.geometry
+#print axioms MLEST.CompositionArithmetic.InternalCat.concrete_face_geometry
+#print axioms MLEST.CompositionArithmetic.InternalCat.IndexedFunctor.agree_on_image
+#print axioms MLEST.CompositionArithmetic.InternalCat.ConcreteCylinderSystem.two_filler_unique
+#print axioms MLEST.CompositionArithmetic.InternalCat.ConcreteCylinderSystem.pair_filler_at_most_one

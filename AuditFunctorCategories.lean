@@ -1,0 +1,18 @@
+import MLEST.InternalFunctorCategory
+import MLEST.InternalCylinderProducts
+#check MLEST.CompositionArithmetic.InternalCat.HasCylinderGeometry
+#check MLEST.CompositionArithmetic.InternalCat.all_internal_functor_categories
+#check MLEST.CompositionArithmetic.InternalCat.internal_cat_endofunctor_category
+#print axioms MLEST.CompositionArithmetic.InternalCat.between_rep
+#print axioms MLEST.CompositionArithmetic.InternalCat.restriction_rep
+#print axioms MLEST.CompositionArithmetic.InternalCat.vertical_rep
+#print axioms MLEST.CompositionArithmetic.InternalCat.CylinderGeometry.triangle_exists_unique
+#print axioms MLEST.CompositionArithmetic.InternalCat.CylinderGeometry.triangle_left_unit
+#print axioms MLEST.CompositionArithmetic.InternalCat.CylinderGeometry.triangle_right_unit
+#print axioms MLEST.CompositionArithmetic.InternalCat.CylinderGeometry.triangles_associative
+#print axioms MLEST.CompositionArithmetic.InternalCat.CylinderGeometry.functor_category
+#print axioms MLEST.CompositionArithmetic.InternalCat.all_internal_functor_categories
+#print axioms MLEST.CompositionArithmetic.InternalCat.internal_cat_endofunctor_category
+#print axioms MLEST.CompositionArithmetic.InternalCat.product_rep
+#print axioms MLEST.CompositionArithmetic.InternalCat.product_map
+#print axioms MLEST.CompositionArithmetic.InternalCat.second_finite_rep

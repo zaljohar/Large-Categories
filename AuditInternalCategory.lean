@@ -1,0 +1,11 @@
+import MLEST.InternalCategoryOfCategories
+#print axioms MLEST.CompositionArithmetic.InternalCat.identity_functor
+#print axioms MLEST.CompositionArithmetic.InternalCat.composite_functor
+#print axioms MLEST.CompositionArithmetic.InternalCat.comp_unique
+#print axioms MLEST.CompositionArithmetic.InternalCat.comp_associative
+#print axioms MLEST.CompositionArithmetic.InternalCat.category_collections
+#print axioms MLEST.CompositionArithmetic.InternalCat.unit_exists_unique
+#print axioms MLEST.CompositionArithmetic.InternalCat.unit_rep
+#print axioms MLEST.CompositionArithmetic.InternalCat.category_laws
+#print axioms MLEST.CompositionArithmetic.InternalCat.internal_cat
+#print axioms MLEST.Reference.exists_countable_frame_with_internal_cat
