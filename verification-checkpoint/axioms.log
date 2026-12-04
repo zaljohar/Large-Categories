@@ -1,0 +1,11 @@
+MLEST.ProofSoFar.model_exists :
+  ∃ A B,
+    ∃ (_ : Nonempty A) (_ : Nonempty B) (_ : Countable A) (_ : Countable B),
+      ∃ F,
+        MLEST.Ext F.membership 1 ∧
+          MLEST.AtLevel F.membership 2 ∧
+            MLEST.IndL1 F.membership ∧
+              MLEST.CompositionArithmetic.FirstFiniteSets F.membership ∧
+                MLEST.CompositionArithmetic.FirstPowersets F.membership ∧
+                  MLEST.CompositionArithmetic.FixedContainerComp F.membership
+'MLEST.ProofSoFar.model_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

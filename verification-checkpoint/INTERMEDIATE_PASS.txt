@@ -1,0 +1,1 @@
+Intermediate two-level theorem checked. NOT expanded consistency, NOT five locks, NOT seven semantic audits.

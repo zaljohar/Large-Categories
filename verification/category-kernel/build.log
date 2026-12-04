@@ -1,0 +1,4 @@
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [2314/2317] Built MLEST.ProofSoFar (1.1s)
+✔ [2316/2317] Built MLEST.SetCategoryModel (1.1s)
+Build completed successfully (2317 jobs).
