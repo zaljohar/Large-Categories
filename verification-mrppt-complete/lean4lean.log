@@ -1,0 +1,5 @@
+[anonymous]:thmDecl MLEST.MRPPT.dep_rep_mixed: lean4lean took 1356
+[anonymous]:thmDecl MLEST.Reference.MixedTableSyntax.tableQuery_correct: lean4lean took 5212
+[anonymous]:thmDecl MLEST.CompositionArithmetic.InternalCat.CylinderIndex.triple_triangle_cover: lean4lean took 3362
+[anonymous]:thmDecl MLEST.MRPPT.exp_rep_mixed: lean4lean took 1401
+checked 14328 declarations

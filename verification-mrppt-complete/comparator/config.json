@@ -1,0 +1,14 @@
+{
+  "challenge_module": "MRPPTCompleteReference",
+  "solution_module": "MLEST.MRPPT.Complete",
+  "theorem_names": [
+    "MLEST.MRPPT.complete_mrppt_of_expanded",
+    "MLEST.MRPPT.expanded_model_with_complete_mrppt"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

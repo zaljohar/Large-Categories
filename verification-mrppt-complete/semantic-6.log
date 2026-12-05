@@ -1,0 +1,7 @@
+6 exactness and logic
+'MLEST.MRPPT.language_coproduct_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.language_quotient_universal' depends on axioms: [propext, Quot.sound]
+'MLEST.MRPPT.language_surjection_coequalizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.impPred_adjunction' does not depend on any axioms
+'MLEST.MRPPT.existsPred_beckChevalley' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.forallPred_beckChevalley' depends on axioms: [propext, Classical.choice, Quot.sound]

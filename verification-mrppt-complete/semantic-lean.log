@@ -1,0 +1,29 @@
+1 frozen base
+'MLEST.Reference.FinalExpanded.expanded_reference_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.complete_mrppt_of_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+2 syntax and coding
+'MLEST.MRPPT.quad_read' depends on axioms: [propext]
+'MLEST.MRPPT.comprehend_unique' does not depend on any axioms
+3 category and carrier
+'MLEST.MRPPT.presheafCategory' depends on axioms: [propext, Quot.sound]
+'MLEST.MRPPT.languageCategory' depends on axioms: [propext, Quot.sound]
+4 finite levels
+'MLEST.MRPPT.dependent_cofinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.stage_rep_mixed' depends on axioms: [propext, Quot.sound]
+5 graded universality
+'MLEST.MRPPT.exp_quotient_hom_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.power_quotient_subobject_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.truth_classifier_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.dep_quotient_slice_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.dependent_common_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.dep_quotient_composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+6 exactness and logic
+'MLEST.MRPPT.language_coproduct_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.language_quotient_universal' depends on axioms: [propext, Quot.sound]
+'MLEST.MRPPT.language_surjection_coequalizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.impPred_adjunction' does not depend on any axioms
+'MLEST.MRPPT.existsPred_beckChevalley' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.forallPred_beckChevalley' depends on axioms: [propext, Classical.choice, Quot.sound]
+7 full model endpoint
+'MLEST.MRPPT.expanded_model_with_complete_mrppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.completion_at' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,21 @@
+Unchanged supplied files: 468
+Updated source, verification scripts, and evidence:
+MLEST/MRPPT/CofinalStages.lean
+MLEST/MRPPT/CompletionCoherence.lean
+MLEST/MRPPT/ExactCompletion.lean
+MLEST/MRPPT/FiniteLanguage.lean
+MLEST/MRPPT/FullSpecification.lean
+MLEST/MRPPT/LanguageQuotient.lean
+MLEST/MRPPT/LanguageRegular.lean
+MLEST/MRPPT/LanguageUniversal.lean
+MLEST/MRPPT/NaturalityCompletion.lean
+MLEST/MRPPT/QuotientNaturality.lean
+MLEST/MRPPT/StageUniversal.lean
+MRPPT_COMPLETE_README.md
+mrppt-complete-source.sha256
+mrppt-completion-source.sha256
+scripts/check-mrppt-complete.sh
+verification-mrppt-complete/comparator/MRPPTCompleteReference.lean
+Added semantic audit inputs:
+AuditMRPPTSemantics.lean
+scripts/check-mrppt-complete-semantics.sh

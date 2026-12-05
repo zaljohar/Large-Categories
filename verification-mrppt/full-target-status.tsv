@@ -1,0 +1,8 @@
+check	status	coverage
+standard-kernel	OPEN	No full HasMRPPT declaration. Implemented modules and core built.
+1-Comparator	OPEN	Core reference and comparison only.
+2-paranoid	OPEN	Core and implemented leaf modules replayed.
+3-con-leche	OPEN	Core endpoint export replayed.
+4-con-ron	OPEN	Core endpoint export replayed.
+5-NanoDa-and-lean4lean	OPEN	Core endpoint export replayed.
+seven-semantic-audits	OPEN	Local coverage and axiom checks by area. Full independent semantic certification pending.

@@ -1,0 +1,17 @@
+check	status	evidence
+Lean build	PASS	build.log
+Trust-zero axiom inventory	PASS	axioms.log
+Lock 2: paranoid kernel	PASS	paranoid.log
+Lock 3: con-leche	PASS	con-leche.log
+Lock 4: con-ron	PASS	con-ron.log
+Lock 5: NanoDa and lean4lean	PASS	nanoda.log; lean4lean.log; NanoDa reported one pretty-printer error and zero typechecking errors
+Frozen reference consistency paranoid replay	PASS	reference-consistency-paranoid.log
+Semantic 1: frozen base	PASS (local)	semantic-1.log; semantic-frozen.log
+Semantic 2: exact syntax and coding	PASS (local)	semantic-2.log
+Semantic 3: category laws and same carrier	PASS (local)	semantic-3.log
+Semantic 4: representation and finite stages	PASS (local)	semantic-4.log
+Semantic 5: graded universal properties	PASS (local)	semantic-5.log
+Semantic 6: exactness and logic	PASS (local)	semantic-6.log
+Semantic 7: dependencies and combined model	PASS (local)	semantic-7.log; semantic-dependencies.log; reference-consistency-paranoid.log
+Independent human semantic certification	NOT PERFORMED	SEMANTIC_AUDIT.md
+Lock 1: sandboxed Comparator	PASS	comparator/comparator.log; comparator/status.log; both combined endpoints

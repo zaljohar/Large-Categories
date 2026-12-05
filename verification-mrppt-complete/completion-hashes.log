@@ -1,0 +1,14 @@
+MLEST/MRPPT/ExactCompletion.lean: OK
+MLEST/MRPPT/MixedStageRepresentation.lean: OK
+MLEST/MRPPT/CofinalStages.lean: OK
+MLEST/MRPPT/FiniteLanguage.lean: OK
+MLEST/MRPPT/NaturalityCompletion.lean: OK
+MLEST/MRPPT/StageUniversal.lean: OK
+MLEST/MRPPT/FullSpecification.lean: OK
+MLEST/MRPPT/Full.lean: OK
+AuditMRPPTFull.lean: OK
+MRPPT_COMPLETION_README.md: OK
+scripts/check-mrppt-completion.sh: OK
+scripts/check-mrppt-comparator-full.sh: OK
+verification-mrppt-completion/comparator/MRPPTFullReference.lean: OK
+verification-mrppt-completion/comparator/config.json: OK

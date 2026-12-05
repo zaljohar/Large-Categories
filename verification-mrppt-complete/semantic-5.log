@@ -1,0 +1,7 @@
+5 graded universality
+'MLEST.MRPPT.exp_quotient_hom_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.power_quotient_subobject_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.truth_classifier_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.dep_quotient_slice_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.dependent_common_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.MRPPT.dep_quotient_composition' depends on axioms: [propext, Classical.choice, Quot.sound]

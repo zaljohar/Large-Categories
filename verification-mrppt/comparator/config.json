@@ -1,0 +1,10 @@
+{
+  "challenge_module": "MRPPTCoreReference",
+  "solution_module": "MLEST.MRPPT.Final",
+  "theorem_names": [
+    "MLEST.MRPPT.graded_presheaf_core_of_expanded",
+    "MLEST.MRPPT.expanded_model_with_mrppt_core"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

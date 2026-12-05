@@ -1,0 +1,15 @@
+MLEST/MRPPT/LanguageUniversal.lean: OK
+MLEST/MRPPT/LanguageQuotient.lean: OK
+MLEST/MRPPT/LanguageRegular.lean: OK
+MLEST/MRPPT/QuotientNaturality.lean: OK
+MLEST/MRPPT/CompletionCoherence.lean: OK
+MLEST/MRPPT/CompleteSpecification.lean: OK
+MLEST/MRPPT/Complete.lean: OK
+AuditMRPPTComplete.lean: OK
+verification-mrppt-complete/comparator/MRPPTCompleteReference.lean: OK
+verification-mrppt-complete/comparator/config.json: OK
+scripts/check-mrppt-comparator-complete.sh: OK
+scripts/check-mrppt-complete.sh: OK
+MRPPT_COMPLETE_README.md: OK
+AuditMRPPTSemantics.lean: OK
+scripts/check-mrppt-complete-semantics.sh: OK
