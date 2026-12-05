@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+export COMPARATOR_BWRAP="${COMPARATOR_BWRAP:-$(command -v bwrap)}"
+ulimit -s 65536
+
+logs="$PWD/verification-mrppt-completion/comparator"
+reference="$(mktemp -d)"
+trap 'rm -rf "$reference"' EXIT
+lake build MLEST.MRPPT.Full
+cp "$logs/MRPPTFullReference.lean" "$reference/"
+targets=(
+  MLEST.MRPPT.mrppt_of_expanded MLEST.MRPPT.expanded_model_with_mrppt
+  propext Classical.choice Quot.sound Quot Quot.mk Quot.lift Quot.ind
+  Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble
+  Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat
+  List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+)
+lake env bash -euo pipefail -c '
+  reference="$1"; shift
+  cd "$reference"
+  export LEAN_PATH="$reference:$LEAN_PATH"
+  lean --trust=0 -o MRPPTFullReference.olean MRPPTFullReference.lean
+  leanexport MRPPTFullReference -- "$@"
+' bash "$reference" "${targets[@]}" > "$reference/challenge.ndjson" 2> "$logs/reference-build.log"
+printf '%s\n' 'Reference compiled and exported successfully with the pinned toolchain.' >> "$logs/reference-build.log"
+lake env leanexport MLEST.MRPPT.Full -- "${targets[@]}" > "$reference/solution.ndjson"
+(cd "$reference" && sha256sum challenge.ndjson solution.ndjson) > "$logs/exports.sha256"
+set +e
+lake comparator --paranoid --config "$logs/config.json" \
+  --challenge-from-export "$reference/challenge.ndjson" \
+  --solution-from-export "$reference/solution.ndjson" 2>&1 | tee "$logs/comparator.log"
+result=${PIPESTATUS[0]}
+printf 'Comparator exit code: %s\n' "$result" > "$logs/status.log"
+exit "$result"
