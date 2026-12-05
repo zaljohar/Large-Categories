@@ -1,0 +1,30 @@
+import MLEST.MRPPT.Final
+
+#print axioms MLEST.MRPPT.comprehend_unique
+#print axioms MLEST.MRPPT.raise_coherence
+#print axioms MLEST.MRPPT.yoneda_correspondence
+#print axioms MLEST.MRPPT.stage_law
+#print axioms MLEST.MRPPT.stage_rep
+#print axioms MLEST.MRPPT.classify_rep
+#print axioms MLEST.MRPPT.evaluation_determines
+#print axioms MLEST.MRPPT.transition_law
+#print axioms MLEST.MRPPT.transition_comp
+#print axioms MLEST.MRPPT.transition_mono
+#print axioms MLEST.MRPPT.common_stage_iff
+#print axioms MLEST.MRPPT.graded_classification
+#print axioms MLEST.MRPPT.gradedFamilyEquiv
+#print axioms MLEST.MRPPT.exp_eval_law
+#print axioms MLEST.MRPPT.exp_eval_rep
+#print axioms MLEST.MRPPT.graded_exponential
+#print axioms MLEST.MRPPT.graded_power
+#print axioms MLEST.MRPPT.dep_law
+#print axioms MLEST.MRPPT.dep_rep
+#print axioms MLEST.MRPPT.graded_dependent
+#print axioms MLEST.MRPPT.quot_kernel
+#print axioms MLEST.MRPPT.factor_equation
+#print axioms MLEST.MRPPT.factor_unique
+#print axioms MLEST.MRPPT.presheafCategory
+#print axioms MLEST.MRPPT.graded_presheaf_core_of_expanded
+#print axioms MLEST.MRPPT.expanded_model_with_mrppt_core
+#print axioms MLEST.MRPPT.exp_common_stage
+#print axioms MLEST.MRPPT.dep_unique
