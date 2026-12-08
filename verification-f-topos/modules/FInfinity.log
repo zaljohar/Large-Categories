@@ -1,0 +1,2 @@
+'MLEST.UniformTopos.FFiniteLimits.recursion_of_subset_names' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FFiniteLimits.categorical_nno' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+'MLEST.UniformTopos.FNumberedHistory.HistoryAt.indexed' depends on axioms: [Classical.choice]
+'MLEST.UniformTopos.FNumberedHistory.Syntax.sentence_correct' depends on axioms: [propext, Quot.sound]
+'MLEST.UniformTopos.FNumberedHistory.Syntax.law_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.numbered_history_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ClosedStage.first_numbered_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeArrayData.ground_numbered_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.numbered_window_history' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

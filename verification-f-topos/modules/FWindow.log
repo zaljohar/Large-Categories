@@ -1,0 +1,5 @@
+'MLEST.UniformTopos.FWindow.RankWindow.sethood_iff_support' depends on axioms: [propext, Quot.sound]
+'MLEST.UniformTopos.FWindow.RankWindow.all_sets_object' depends on axioms: [propext, Quot.sound]
+'MLEST.UniformTopos.FWindow.RankWindow.interpreted_singleton' depends on axioms: [propext, Quot.sound]
+'MLEST.UniformTopos.FWindow.RankWindow.represented_map_is_interpreted_set' depends on axioms: [propext, Quot.sound]
+'MLEST.UniformTopos.FWindow.RankWindow.first_representative' depends on axioms: [propext, Quot.sound]

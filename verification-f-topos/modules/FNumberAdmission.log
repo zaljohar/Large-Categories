@@ -1,0 +1,5 @@
+'MLEST.HUInfinity.LargeArrayData.ground_number_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.named_hu_nno_admitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.numbered_cutoff_has_two_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

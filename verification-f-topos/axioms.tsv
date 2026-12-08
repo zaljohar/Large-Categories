@@ -1,0 +1,177 @@
+module	declaration	axioms
+FWindow	MLEST.UniformTopos.FWindow.RankWindow.sethood_iff_support	Quot.sound, propext
+FWindow	MLEST.UniformTopos.FWindow.RankWindow.all_sets_object	Quot.sound, propext
+FWindow	MLEST.UniformTopos.FWindow.RankWindow.interpreted_singleton	Quot.sound, propext
+FWindow	MLEST.UniformTopos.FWindow.RankWindow.represented_map_is_interpreted_set	Quot.sound, propext
+FWindow	MLEST.UniformTopos.FWindow.RankWindow.first_representative	Quot.sound, propext
+FMarkerReduct	MLEST.HUInfinity.ER.eraseFormulaMarks_eval	Quot.sound, propext
+FMarkerReduct	MLEST.HUInfinity.ER.CountableDiagram.eraseMarks	Quot.sound, propext
+FProtectedRank	MLEST.HUInfinity.ClosedStage.protected_subset_repr	Classical.choice, Quot.sound, propext
+FProtectedRank	MLEST.HUInfinity.ClosedStage.protected_subset_of_stage	Classical.choice, Quot.sound, propext
+FProtectedRank	MLEST.HUInfinity.LargeArrayData.protected_code_small	Classical.choice, Quot.sound, propext
+FProtectedRank	MLEST.HUInfinity.LargeArrayData.protected_assigned_reserved	Classical.choice, Quot.sound, propext
+FProtectedRank	MLEST.HUInfinity.LargeArrayData.assigned_reserved_of_protected_card	Classical.choice, Quot.sound, propext
+FProtectedRank	MLEST.HUInfinity.LargeArrayData.high_protected_assigned_reserved	Classical.choice, Quot.sound, propext
+FPureRank	MLEST.HUInfinity.LargeSeed.pureCode_injective	Classical.choice, Quot.sound, propext
+FPureRank	MLEST.HUInfinity.LargeSeed.E_pureCode_iff	Classical.choice, Quot.sound, propext
+FPureRank	MLEST.HUInfinity.LargeSeed.pureCode_rank_below	Classical.choice, Quot.sound, propext
+FPureRank	MLEST.HUInfinity.LargeSeed.E_pureCode_powerset	Classical.choice, Quot.sound, propext
+FPureRank	MLEST.HUInfinity.LargeSeed.pureLabel_fiber_equiv	Classical.choice, Quot.sound, propext
+FPureRank	MLEST.HUInfinity.LargeSeed.pureLabel_power	Classical.choice, Quot.sound, propext
+FPureRank	MLEST.HUInfinity.LargeSeed.pureLabel_separate	Classical.choice, Quot.sound, propext
+FPureRank	MLEST.HUInfinity.LargeSeed.pureRank_transitive	Classical.choice, Quot.sound, propext
+FPureRank	MLEST.HUInfinity.LargeSeed.pureRank_fiber_card	Classical.choice, Quot.sound, propext
+FPureRank	MLEST.HUInfinity.LargeSeed.pureRank_member_power	Classical.choice, Quot.sound, propext
+FPureRank	MLEST.HUInfinity.LargeSeed.pureRank_pair_closed	Classical.choice, Quot.sound, propext
+FBlockFilter	MLEST.HUInfinity.ER.exists_patternFilter_with_unbounded_marker	Classical.choice, Quot.sound, propext
+FBlockFilter	MLEST.HUInfinity.ER.exists_patternFilter_on_blocks	Classical.choice, Quot.sound, propext
+FBlockFilter	MLEST.HUInfinity.ER.block_marker_fixed_nonstandard	Classical.choice, Quot.sound, propext
+FShiftSquare	MLEST.HUInfinity.ER.CountableDiagram.evenStages	Quot.sound, propext
+FShiftSquare	MLEST.HUInfinity.ER.CountableDiagram.evenStages_shift_through_middle	Quot.sound, propext
+FShiftSquare	MLEST.HUInfinity.ER.CountableDiagram.evenStages_mem2_iff	Classical.choice, Quot.sound, propext
+FShiftSquare	MLEST.HUInfinity.ER.CountableDiagram.evenStages_assignment	Classical.choice, Quot.sound, propext
+FShiftSquare	MLEST.HUInfinity.ER.CountableDiagram.auxiliaryMarker_square	Quot.sound, propext
+FShiftSquare	MLEST.HUInfinity.ER.CountableDiagram.rankMarker_even_shift	Classical.choice, Quot.sound, propext
+FShiftSquare	MLEST.HUInfinity.ER.CountableDiagram.rankMarker_first_between	Classical.choice, Quot.sound, propext
+FRankNames	MLEST.UniformTopos.FRankNames.tagged_f_equality	
+FRankNames	MLEST.UniformTopos.FRankNames.tagged_f_atom	
+FRankNames	MLEST.UniformTopos.FRankNames.tagged_f_names_set	propext
+FRankNames	MLEST.UniformTopos.FRankNames.tagged_f_names_pair	propext
+FRankNames	MLEST.UniformTopos.FRankNames.tagged_pair_atom	
+FRankNames	MLEST.UniformTopos.FRankNames.supported_tagged_recoding	Classical.choice, Quot.sound, propext
+FRankNames	MLEST.UniformTopos.FRankNames.supported_lf_tagged	Classical.choice, Quot.sound, propext
+FRankNames	MLEST.UniformTopos.FRankNames.power_incidence_tagged	Classical.choice, Quot.sound, propext
+FRankNames	MLEST.UniformTopos.FRankNames.supported_lf	Classical.choice, Quot.sound, propext
+FRankNames	MLEST.UniformTopos.FRankNames.supported_pr	Classical.choice, Quot.sound, propext
+FRankNames	MLEST.UniformTopos.FRankNames.FirstPowerHistory.pair_closed	propext
+FRankNames	MLEST.UniformTopos.FRankNames.cutoff_of_history	
+FRankNames	MLEST.UniformTopos.FRankNames.first_overspill	Classical.choice, Quot.sound, propext
+FRankNames	MLEST.UniformTopos.FRankNames.first_nonstandard_above	Classical.choice, Quot.sound, propext
+FRankNames	MLEST.UniformTopos.FRankNames.numbered_history_bounded	Classical.choice, Quot.sound, propext
+FRankNames	MLEST.UniformTopos.FRankNames.numbered_domain_proper	Classical.choice, Quot.sound, propext
+FRankNames	MLEST.UniformTopos.FRankNames.cutoff_of_numbered_history	Classical.choice, Quot.sound, propext
+FRankNames	MLEST.UniformTopos.FRankNames.cutoff_pr	Classical.choice, Quot.sound, propext
+FRankNames	MLEST.UniformTopos.FRankNames.cutoff_lf_pr	Classical.choice, Quot.sound, propext
+FSize	MLEST.HUInfinity.LargeArrayData.ground_size_smallTarget	Classical.choice, Quot.sound, propext
+FSize	MLEST.HUInfinity.ER.CountableDiagram.not_hu_small_of_large_assignment	Classical.choice, Quot.sound, propext
+FSize	MLEST.HUInfinity.LargeArrayData.ground_named_large	Classical.choice, Quot.sound, propext
+FSize	MLEST.HUInfinity.ER.CountableDiagram.named_large_not_hu_small	Classical.choice, Quot.sound, propext
+FExponentials	MLEST.UniformTopos.FExponentials.exponential_of_subset_names	Classical.choice, Quot.sound, propext
+FExponentials	MLEST.UniformTopos.FExponentials.admitted_exponential	Classical.choice, Quot.sound, propext
+FMarkedPattern	MLEST.HUInfinity.ER.shiftResultFromPattern	Classical.choice, Quot.sound, propext
+FMarkedPattern	MLEST.HUInfinity.ER.countable_diagram_retaining_marker	Classical.choice, Quot.sound, propext
+FMarkedPattern	MLEST.HUInfinity.ER.exists_countable_ER_diagram_with_block_marker	Classical.choice, Quot.sound, propext
+FMarkedPattern	MLEST.HUInfinity.ER.exists_countable_ER_diagram_with_numeric_block_marker	Classical.choice, Quot.sound, propext
+FConcreteRanks	MLEST.HUInfinity.LargeSeed.movingHeight_strict	Classical.choice, Quot.sound, propext
+FConcreteRanks	MLEST.HUInfinity.LargeSeed.movingHeight_below	Classical.choice, Quot.sound, propext
+FConcreteRanks	MLEST.HUInfinity.LargeSeed.movingHeight_fiber_lower	Classical.choice, Quot.sound, propext
+FConcreteRanks	MLEST.HUInfinity.LargeSeed.movingHeight_power_fiber_protected	Classical.choice, Quot.sound, propext
+FConcreteRanks	MLEST.HUInfinity.LargeSeed.movingHeight_seed_below_ground	Classical.choice, Quot.sound, propext
+FConcreteRanks	MLEST.HUInfinity.LargeSeed.movingPowerLabel_exact	Classical.choice, Quot.sound, propext
+FConcreteRanks	MLEST.HUInfinity.LargeSeed.movingRankLabel_pair_closed	Classical.choice, Quot.sound, propext
+FConcreteRanks	MLEST.HUInfinity.LargeSeed.movingRankLabel_card_bounds	Classical.choice, Quot.sound, propext
+FConcreteRanks	MLEST.HUInfinity.LargeSeed.movingPowerLabel_card_bounds	Classical.choice, Quot.sound, propext
+FConcreteRanks	MLEST.HUInfinity.LargeSeed.movingSeedLabel_card_bound	Classical.choice, Quot.sound, propext
+FWindowTransfer	MLEST.HUInfinity.ER.protectedReservoirLaw_correct	Classical.choice, Quot.sound, propext
+FWindowTransfer	MLEST.HUInfinity.ER.protectedPowerStabilityLaw_correct	Classical.choice, Quot.sound, propext
+FWindowTransfer	MLEST.HUInfinity.ER.CountableDiagram.protectedRankWindow	Classical.choice, Quot.sound, propext
+FRankGround	MLEST.HUInfinity.LargeArrayData.ground_rank_marker	Classical.choice, Quot.sound, propext
+FRankGround	MLEST.HUInfinity.LargeArrayData.ground_rank_stage	Classical.choice, Quot.sound, propext
+FRankGround	MLEST.HUInfinity.LargeArrayData.ground_rank_chain	Classical.choice, Quot.sound, propext
+FRankGround	MLEST.HUInfinity.LargeArrayData.ground_protected_reservoir	Classical.choice, Quot.sound, propext
+FRankGround	MLEST.HUInfinity.LargeArrayData.ground_protected_power_stable	Classical.choice, Quot.sound, propext
+FMarkedDiagram	MLEST.HUInfinity.LargeArrayData.erase_marked_ground	Classical.choice, Quot.sound, propext
+FMarkedDiagram	MLEST.HUInfinity.LargeArrayData.exists_marked_diagram	Classical.choice, Quot.sound, propext
+FMarkedDiagram	MLEST.HUInfinity.LargeArrayData.markedDiagramReduct	Classical.choice, Quot.sound, propext
+FAllSetsSize	MLEST.HUInfinity.LargeArrayData.ground_marked_power_large	Classical.choice, Quot.sound, propext
+FAllSetsSize	MLEST.HUInfinity.ER.CountableDiagram.all_sets_no_injection_to_hu_in_reduct	Classical.choice, Quot.sound, propext
+FPowerReadout	MLEST.HUInfinity.LargeArrayData.ground_power_marks	Classical.choice, Quot.sound, propext
+FPowerReadout	MLEST.HUInfinity.ER.CountableDiagram.marked_window_exists	Classical.choice, Quot.sound, propext
+FConstruction	MLEST.UniformTopos.FWindow.RankWindow.window_cutoff	Classical.choice, Quot.sound, propext
+FConstruction	MLEST.UniformTopos.FWindow.RankWindow.all_sets_in_cut	Quot.sound, propext
+FConstruction	MLEST.UniformTopos.FWindow.RankWindow.interpreted_lf_pr	Classical.choice, Quot.sound, propext
+FConstruction	MLEST.UniformTopos.FWindow.RankWindow.window_exponential	Classical.choice, Quot.sound, propext
+FWindowModel	MLEST.HUInfinity.protected_large_window_from_ER	Classical.choice, Quot.sound, propext
+FBlockOrder	MLEST.HUInfinity.ER.blockIndex_card	Classical.choice, Quot.sound, propext
+FBlockOrder	MLEST.HUInfinity.ER.blockIndex_wellFounded	Classical.choice, Quot.sound, propext
+FNumberedGround	MLEST.HUInfinity.LargeSeed.movingNumberedRankLabel_step	Classical.choice, Quot.sound, propext
+FNumberedGround	MLEST.HUInfinity.LargeSeed.movingNumberedRankLabel_mem_later	Classical.choice, Quot.sound, propext
+FNumberedGround	MLEST.HUInfinity.LargeSeed.movingHistoryLabel_in_seed	Classical.choice, Quot.sound, propext
+FNumberedGround	MLEST.HUInfinity.LargeSeed.movingHistoryLabel_read	Classical.choice, Quot.sound, propext
+FNumberedGround	MLEST.HUInfinity.LargeSeed.number_mem_movingRank	Classical.choice, Quot.sound, propext
+FNumberedTransport	MLEST.UniformTopos.FNumberedHistory.HistoryAt.indexed	Classical.choice
+FNumberedTransport	MLEST.UniformTopos.FNumberedHistory.Syntax.sentence_correct	Quot.sound, propext
+FNumberedTransport	MLEST.UniformTopos.FNumberedHistory.Syntax.law_correct	Classical.choice, Quot.sound, propext
+FNumberedTransport	MLEST.HUInfinity.ER.CountableDiagram.numbered_history_at	Classical.choice, Quot.sound, propext
+FNumberedTransport	MLEST.HUInfinity.ClosedStage.first_numbered_history	Classical.choice, Quot.sound, propext
+FNumberedTransport	MLEST.HUInfinity.LargeArrayData.ground_numbered_history	Classical.choice, Quot.sound, propext
+FNumberedTransport	MLEST.HUInfinity.ER.CountableDiagram.numbered_window_history	Classical.choice, Quot.sound, propext
+FNumberedGroundBridge	MLEST.HUInfinity.LargeSeed.movingHistoryLabel_historyAt	Classical.choice, Quot.sound, propext
+FNumericReadout	MLEST.HUInfinity.ER.CountableDiagram.namedNumeral_succ	Classical.choice, Quot.sound, propext
+FNumericReadout	MLEST.HUInfinity.ER.CountableDiagram.namedNumber_natural	Classical.choice, Quot.sound, propext
+FNumericReadout	MLEST.HUInfinity.LargeArrayData.ground_numbered_laws	Classical.choice, Quot.sound, propext
+FPowerReadoutPinned	MLEST.HUInfinity.ER.CountableDiagram.marked_window_exists_pinned	Classical.choice, Quot.sound, propext
+FWindowGeometry	MLEST.HUInfinity.LargeArrayData.ground_geometry	Classical.choice, Quot.sound, propext
+FWindowGeometry	MLEST.HUInfinity.ER.CountableDiagram.rank_window_geometry	Classical.choice, Quot.sound, propext
+FGlobalRank	MLEST.HUInfinity.LargeArrayData.ground_globalRank	Classical.choice, Quot.sound, propext
+FGlobalRank	MLEST.HUInfinity.ER.CountableDiagram.globalRankFacts	Classical.choice, Quot.sound, propext
+FGlobalRank	MLEST.HUInfinity.ER.CountableDiagram.stagePower_iff_globalSubset	Quot.sound
+FGlobalRank	MLEST.HUInfinity.ER.CountableDiagram.windowCarrierGlobalEquiv	Classical.choice, Quot.sound, propext
+FGlobalRank	MLEST.HUInfinity.ER.CountableDiagram.windowSetsGlobalEquiv	Classical.choice, Quot.sound, propext
+FGlobalRank	MLEST.HUInfinity.LargeArrayData.ground_globalLabelAlgebra	Classical.choice, Quot.sound, propext
+FGlobalRank	MLEST.HUInfinity.ER.CountableDiagram.globalLabel_ext	Classical.choice, Quot.sound, propext
+FGlobalRank	MLEST.HUInfinity.ER.CountableDiagram.globalLabel_firstFinite	Classical.choice, Quot.sound, propext
+FStratifiedReadout	MLEST.UniformTopos.FStratifiedReadout.Coordinates.formulaCode_eval	Classical.choice, Quot.sound, propext
+FStratifiedReadout	MLEST.UniformTopos.FStratifiedReadout.Coordinates.stratified_comprehension	Classical.choice, Quot.sound, propext
+FStratifiedReadout	MLEST.UniformTopos.FStratifiedReadout.rank_stratified_comprehension	Classical.choice, Quot.sound, propext
+FStratifiedReadout	MLEST.UniformTopos.FStratifiedReadout.LabelReadout.diagram_first_separation	Classical.choice, Quot.sound, propext
+FStratifiedReadout	MLEST.UniformTopos.FStratifiedReadout.LabelReadout.concrete_ground_first_separation	Classical.choice, Quot.sound, propext
+FStratifiedReadout	MLEST.UniformTopos.FStratifiedReadout.LabelReadout.window_stratified_comprehension	Classical.choice, Quot.sound, propext
+FStratifiedReadout	MLEST.UniformTopos.FStratifiedReadout.LabelReadout.diagram_pair_closed	Classical.choice, Quot.sound, propext
+FStratifiedReadout	MLEST.UniformTopos.FStratifiedReadout.LabelReadout.concrete_ground_pair_closed	Classical.choice, Quot.sound, propext
+FStratifiedReadout	MLEST.UniformTopos.FStratifiedReadout.LabelReadout.window_stratified_comprehension_from_ground	Classical.choice, Quot.sound, propext
+FStratifiedReadout	MLEST.UniformTopos.FStratifiedReadout.LabelReadout.window_stratified_rank_from_ground	Classical.choice, Quot.sound, propext
+FFiniteLimits	MLEST.UniformTopos.FFiniteLimits.category	Classical.choice, Quot.sound, propext
+FFiniteLimits	MLEST.UniformTopos.FFiniteLimits.finite_limits	Classical.choice, Quot.sound, propext
+FClassifier	MLEST.UniformTopos.FFiniteLimits.exists_subobject_classifier	Classical.choice, Quot.sound, propext
+FClassifier	MLEST.UniformTopos.FFiniteLimits.split_epimorphism	Classical.choice, Quot.sound, propext
+FClassifier	MLEST.UniformTopos.FFiniteLimits.monic_iff_injective	Classical.choice, Quot.sound, propext
+FClassifier	MLEST.UniformTopos.FFiniteLimits.epic_iff_surjective	Classical.choice, Quot.sound, propext
+FInfinity	MLEST.UniformTopos.FFiniteLimits.recursion_of_subset_names	Classical.choice, Quot.sound, propext
+FInfinity	MLEST.UniformTopos.FFiniteLimits.categorical_nno	Classical.choice, Quot.sound, propext
+FETCS	MLEST.UniformTopos.FFiniteLimits.ordinary_etcs_from_names	Classical.choice, Quot.sound, propext
+FETCS	MLEST.UniformTopos.FFiniteLimits.ordinary_etcs_on_points	Classical.choice, Quot.sound, propext
+FETCS	MLEST.UniformTopos.FFiniteLimits.has_pullbacks	Classical.choice, Quot.sound, propext
+FNumberAdmission	MLEST.HUInfinity.LargeArrayData.ground_number_rank	Classical.choice, Quot.sound, propext
+FNumberAdmission	MLEST.HUInfinity.ER.CountableDiagram.named_hu_nno_admitted	Classical.choice, Quot.sound, propext
+FNumberAdmission	MLEST.HUInfinity.ER.CountableDiagram.numbered_cutoff_has_two_points	Classical.choice, Quot.sound, propext
+FSizeComparison	MLEST.HUInfinity.ER.ComparisonSyntax.smallIntoLarge_correct	Classical.choice, Quot.sound, propext
+FSizeComparison	MLEST.HUInfinity.LargeArrayData.ground_small_into_large	Classical.choice, Quot.sound, propext
+FSizeComparison	MLEST.HUInfinity.ER.CountableDiagram.assigned_injection_of_small_large	Classical.choice, Quot.sound, propext
+FSizeComparison	MLEST.HUInfinity.ER.CountableDiagram.hu_injects_into_all_sets	Classical.choice, Quot.sound, propext
+FCantor	MLEST.UniformTopos.FRankNames.power_name_injection	Classical.choice, Quot.sound, propext
+FCantor	MLEST.UniformTopos.FRankNames.no_power_name_injection	Classical.choice, Quot.sound, propext
+FCantor	MLEST.UniformTopos.FRankNames.no_power_name_surjection	Classical.choice, Quot.sound, propext
+FCantor	MLEST.UniformTopos.FRankNames.cutoff_no_dominating	Classical.choice, Quot.sound, propext
+FCantor	MLEST.UniformTopos.FRankNames.cutoff_strict_power	Classical.choice, Quot.sound, propext
+FCantor	MLEST.UniformTopos.FRankNames.cutoff_no_domain_set	Classical.choice, Quot.sound, propext
+FCantor	MLEST.UniformTopos.FRankNames.cutoff_strict_power_categorical	Classical.choice, Quot.sound, propext
+FTaggedGraphs	MLEST.UniformTopos.FTaggedGraphs.encode_graph	Classical.choice, Quot.sound, propext
+FTaggedGraphs	MLEST.UniformTopos.FTaggedGraphs.decode_graph	Classical.choice, Quot.sound, propext
+FTaggedGraphs	MLEST.UniformTopos.FTaggedGraphs.graphEquiv	Classical.choice, Quot.sound, propext
+FTaggedGraphs	MLEST.UniformTopos.FTaggedGraphs.graphEquiv_edges	Classical.choice, Quot.sound, propext
+FTaggedGraphs	MLEST.UniformTopos.FTaggedGraphs.tagged_graph_interpreted	Quot.sound, propext
+FTaggedGraphs	MLEST.UniformTopos.FTaggedGraphs.taggedIdentity_edges	Classical.choice, Quot.sound, propext
+FTaggedGraphs	MLEST.UniformTopos.FTaggedGraphs.taggedCompose_edges	Classical.choice, Quot.sound, propext
+FTaggedGraphs	MLEST.UniformTopos.FTaggedGraphs.taggedCategory	Classical.choice, Quot.sound, propext
+FTaggedGraphs	MLEST.UniformTopos.FTaggedGraphs.exactGraphCategoryEquivalence	Classical.choice, Quot.sound, propext
+FWindowCategory	MLEST.HUInfinity.NumberedFWindow.all_sets_admitted	Quot.sound, propext
+FWindowCategory	MLEST.HUInfinity.NumberedFWindow.all_sets_is_power	Quot.sound, propext
+FWindowCategory	MLEST.HUInfinity.NumberedFWindow.universe_omitted	Quot.sound, propext
+FWindowCategory	MLEST.HUInfinity.NumberedFWindow.interpreted_extensionality	Quot.sound, propext
+FWindowCategory	MLEST.HUInfinity.NumberedFWindow.singleton_universe_admitted	Quot.sound, propext
+FWindowCategory	MLEST.HUInfinity.NumberedFWindow.exact_graph_admitted	Quot.sound, propext
+FWindowCategory	MLEST.HUInfinity.NumberedFWindow.local_f_pr	Classical.choice, Quot.sound, propext
+FWindowCategory	MLEST.HUInfinity.NumberedFWindow.ordinary_etcs	Classical.choice, Quot.sound, propext
+FNumberedWindowModel	MLEST.HUInfinity.numbered_large_window_from_ER	Classical.choice, Quot.sound, propext
+FToposEndpoint	MLEST.HUInfinity.f_topos_two_level_from_ER	Classical.choice, Quot.sound, propext

@@ -1,0 +1,4 @@
+'MLEST.HUInfinity.LargeArrayData.ground_marked_power_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.all_sets_no_injection_to_hu_in_reduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

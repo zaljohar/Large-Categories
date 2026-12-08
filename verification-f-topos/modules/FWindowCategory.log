@@ -1,0 +1,8 @@
+'MLEST.HUInfinity.NumberedFWindow.all_sets_admitted' depends on axioms: [propext, Quot.sound]
+'MLEST.HUInfinity.NumberedFWindow.all_sets_is_power' depends on axioms: [propext, Quot.sound]
+'MLEST.HUInfinity.NumberedFWindow.universe_omitted' depends on axioms: [propext, Quot.sound]
+'MLEST.HUInfinity.NumberedFWindow.interpreted_extensionality' depends on axioms: [propext, Quot.sound]
+'MLEST.HUInfinity.NumberedFWindow.singleton_universe_admitted' depends on axioms: [propext, Quot.sound]
+'MLEST.HUInfinity.NumberedFWindow.exact_graph_admitted' depends on axioms: [propext, Quot.sound]
+'MLEST.HUInfinity.NumberedFWindow.local_f_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.NumberedFWindow.ordinary_etcs' depends on axioms: [propext, Classical.choice, Quot.sound]

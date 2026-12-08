@@ -1,0 +1,8 @@
+'MLEST.HUInfinity.ER.shiftResultFromPattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.countable_diagram_retaining_marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.exists_countable_ER_diagram_with_block_marker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.HUInfinity.ER.exists_countable_ER_diagram_with_numeric_block_marker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'MLEST.HUInfinity.ER.protectedReservoirLaw_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.protectedPowerStabilityLaw_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.protectedRankWindow' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+'MLEST.HUInfinity.LargeSeed.movingHeight_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeSeed.movingHeight_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeSeed.movingHeight_fiber_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeSeed.movingHeight_power_fiber_protected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.HUInfinity.LargeSeed.movingHeight_seed_below_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeSeed.movingPowerLabel_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeSeed.movingRankLabel_pair_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeSeed.movingRankLabel_card_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeSeed.movingPowerLabel_card_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeSeed.movingSeedLabel_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'MLEST.UniformTopos.FFiniteLimits.ordinary_etcs_from_names' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FFiniteLimits.ordinary_etcs_on_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FFiniteLimits.has_pullbacks' depends on axioms: [propext, Classical.choice, Quot.sound]

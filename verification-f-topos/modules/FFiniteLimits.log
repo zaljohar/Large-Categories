@@ -1,0 +1,2 @@
+'MLEST.UniformTopos.FFiniteLimits.category' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FFiniteLimits.finite_limits' depends on axioms: [propext, Classical.choice, Quot.sound]

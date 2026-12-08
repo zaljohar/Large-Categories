@@ -1,0 +1,19 @@
+'MLEST.UniformTopos.FRankNames.tagged_f_equality' does not depend on any axioms
+'MLEST.UniformTopos.FRankNames.tagged_f_atom' does not depend on any axioms
+'MLEST.UniformTopos.FRankNames.tagged_f_names_set' depends on axioms: [propext]
+'MLEST.UniformTopos.FRankNames.tagged_f_names_pair' depends on axioms: [propext]
+'MLEST.UniformTopos.FRankNames.tagged_pair_atom' does not depend on any axioms
+'MLEST.UniformTopos.FRankNames.supported_tagged_recoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.supported_lf_tagged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.power_incidence_tagged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.supported_lf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.supported_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.FirstPowerHistory.pair_closed' depends on axioms: [propext]
+'MLEST.UniformTopos.FRankNames.cutoff_of_history' does not depend on any axioms
+'MLEST.UniformTopos.FRankNames.first_overspill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.first_nonstandard_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.numbered_history_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.numbered_domain_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.cutoff_of_numbered_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.cutoff_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.cutoff_lf_pr' depends on axioms: [propext, Classical.choice, Quot.sound]

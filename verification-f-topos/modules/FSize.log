@@ -1,0 +1,8 @@
+'MLEST.HUInfinity.LargeArrayData.ground_size_smallTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.not_hu_small_of_large_assignment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.HUInfinity.LargeArrayData.ground_named_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.named_large_not_hu_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

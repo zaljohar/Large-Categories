@@ -1,0 +1,3 @@
+'MLEST.HUInfinity.LargeArrayData.erase_marked_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeArrayData.exists_marked_diagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeArrayData.markedDiagramReduct' depends on axioms: [propext, Classical.choice, Quot.sound]

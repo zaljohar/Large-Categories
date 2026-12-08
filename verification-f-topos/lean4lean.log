@@ -1,0 +1,17 @@
+[anonymous]:inductDecl [MLEST.HUInfinity.ER.NumberedLaws]: lean4lean took 1058
+[anonymous]:thmDecl _private.MLEST.HUInfinity.LargeAuxiliary.0.MLEST.HUInfinity.LargeArrayData.auxiliaryMembership.match_1.eq_15: lean4lean took 2216
+[anonymous]:thmDecl MLEST.Feferman.selBody_correct: lean4lean took 1540
+[anonymous]:inductDecl [MLEST.HUInfinity.ER.ArithmeticLaws]: lean4lean took 25148
+[anonymous]:thmDecl MLEST.UniformTopos.FExponentials.exponential_of_subset_names: lean4lean took 1194
+[anonymous]:thmDecl _private.MLEST.UniformTopos.FInfinity.0.MLEST.UniformTopos.FFiniteLimits.hu_successor: lean4lean took 1374
+[anonymous]:thmDecl MLEST.UniformTopos.FFiniteLimits.recursion_of_subset_names: lean4lean took 2118
+[anonymous]:thmDecl MLEST.UniformTopos.FNumberedHistory.Syntax.sentence_correct: lean4lean took 1456
+[anonymous]:thmDecl MLEST.Reference.FirstArithmeticSyntax.productQ_correct: lean4lean took 1216
+[anonymous]:thmDecl MLEST.Reference.ArithmeticGraphLaws.law_correct: lean4lean took 2898
+[anonymous]:thmDecl MLEST.Reference.FirstArithmeticSyntax.sumQ_correct: lean4lean took 1561
+[anonymous]:thmDecl _private.MLEST.UniformTopos.FStratifiedReadout.0.MLEST.HUInfinity.LargeArrayData.auxiliaryMembership.match_1.eq_15: lean4lean took 2575
+[anonymous]:thmDecl MLEST.Reference.MixedTableSyntax.tableQuery_correct: lean4lean took 42551
+[anonymous]:thmDecl _private.MLEST.HUInfinity.LargeNamedNNO.0.MLEST.HUInfinity.LargeArrayData.auxiliaryMembership.match_1.eq_15: lean4lean took 1214
+[anonymous]:thmDecl MLEST.HUInfinity.LargeArrayData.assign_tag_view: lean4lean took 2608
+[anonymous]:thmDecl MLEST.HUInfinity.LargeArrayData.arithmeticNames_coherent: lean4lean took 42932
+checked 14002 declarations

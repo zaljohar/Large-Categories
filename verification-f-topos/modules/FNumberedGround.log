@@ -1,0 +1,7 @@
+'MLEST.HUInfinity.LargeSeed.movingNumberedRankLabel_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeSeed.movingNumberedRankLabel_mem_later' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.HUInfinity.LargeSeed.movingHistoryLabel_in_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeSeed.movingHistoryLabel_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeSeed.number_mem_movingRank' depends on axioms: [propext, Classical.choice, Quot.sound]

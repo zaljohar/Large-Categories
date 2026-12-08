@@ -1,0 +1,9 @@
+'MLEST.UniformTopos.FRankNames.power_name_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.no_power_name_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.no_power_name_surjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.cutoff_no_dominating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.cutoff_strict_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.cutoff_no_domain_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FRankNames.cutoff_strict_power_categorical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

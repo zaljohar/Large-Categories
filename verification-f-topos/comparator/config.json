@@ -1,0 +1,7 @@
+{
+  "challenge_module": "FToposReference",
+  "solution_module": "MLEST.UniformTopos.FToposEndpoint",
+  "theorem_names": ["MLEST.HUInfinity.f_topos_two_level_from_ER"],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

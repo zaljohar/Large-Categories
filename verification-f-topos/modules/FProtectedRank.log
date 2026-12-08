@@ -1,0 +1,10 @@
+'MLEST.HUInfinity.ClosedStage.protected_subset_repr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ClosedStage.protected_subset_of_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeArrayData.protected_code_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeArrayData.protected_assigned_reserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeArrayData.assigned_reserved_of_protected_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.HUInfinity.LargeArrayData.high_protected_assigned_reserved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

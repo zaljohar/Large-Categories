@@ -1,0 +1,3 @@
+'MLEST.HUInfinity.ER.CountableDiagram.namedNumeral_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.namedNumber_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeArrayData.ground_numbered_laws' depends on axioms: [propext, Classical.choice, Quot.sound]

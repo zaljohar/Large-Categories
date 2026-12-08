@@ -1,0 +1,4 @@
+'MLEST.UniformTopos.FExponentials.exponential_of_subset_names' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.UniformTopos.FExponentials.admitted_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'MLEST.UniformTopos.FWindow.RankWindow.window_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FWindow.RankWindow.all_sets_in_cut' depends on axioms: [propext, Quot.sound]
+'MLEST.UniformTopos.FWindow.RankWindow.interpreted_lf_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FWindow.RankWindow.window_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]

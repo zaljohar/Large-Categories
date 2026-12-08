@@ -1,0 +1,2 @@
+'MLEST.HUInfinity.ER.blockIndex_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.blockIndex_wellFounded' depends on axioms: [propext, Classical.choice, Quot.sound]

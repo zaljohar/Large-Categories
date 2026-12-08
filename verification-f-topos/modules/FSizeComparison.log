@@ -1,0 +1,8 @@
+'MLEST.HUInfinity.ER.ComparisonSyntax.smallIntoLarge_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeArrayData.ground_small_into_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.assigned_injection_of_small_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.hu_injects_into_all_sets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

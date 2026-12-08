@@ -1,0 +1,30 @@
+'MLEST.UniformTopos.FStratifiedReadout.Coordinates.formulaCode_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.UniformTopos.FStratifiedReadout.Coordinates.stratified_comprehension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.UniformTopos.FStratifiedReadout.rank_stratified_comprehension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.UniformTopos.FStratifiedReadout.LabelReadout.diagram_first_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.UniformTopos.FStratifiedReadout.LabelReadout.concrete_ground_first_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.UniformTopos.FStratifiedReadout.LabelReadout.window_stratified_comprehension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.UniformTopos.FStratifiedReadout.LabelReadout.diagram_pair_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.UniformTopos.FStratifiedReadout.LabelReadout.concrete_ground_pair_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.UniformTopos.FStratifiedReadout.LabelReadout.window_stratified_comprehension_from_ground' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.UniformTopos.FStratifiedReadout.LabelReadout.window_stratified_rank_from_ground' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

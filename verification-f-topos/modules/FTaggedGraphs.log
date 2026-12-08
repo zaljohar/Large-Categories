@@ -1,0 +1,11 @@
+'MLEST.UniformTopos.FTaggedGraphs.encode_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FTaggedGraphs.decode_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FTaggedGraphs.graphEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FTaggedGraphs.graphEquiv_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FTaggedGraphs.tagged_graph_interpreted' depends on axioms: [propext, Quot.sound]
+'MLEST.UniformTopos.FTaggedGraphs.taggedIdentity_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FTaggedGraphs.taggedCompose_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FTaggedGraphs.taggedCategory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.UniformTopos.FTaggedGraphs.exactGraphCategoryEquivalence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

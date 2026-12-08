@@ -1,0 +1,13 @@
+check	status	exit
+trust-zero	PASS	0
+semantic-groups	PASS	0
+paranoid	PASS	0
+proof-export	PASS	0
+proof-export-repeat	PASS	0
+reproducibility	PASS	0
+reference-export	PASS	0
+comparator	PASS	0
+lean4lean	PASS	0
+con-leche	PASS	0
+con-ron	PASS	0
+nanoda	PASS	0

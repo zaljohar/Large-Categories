@@ -1,0 +1,12 @@
+'MLEST.HUInfinity.LargeArrayData.ground_globalRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.globalRankFacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.stagePower_iff_globalSubset' depends on axioms: [Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.windowCarrierGlobalEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.windowSetsGlobalEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.LargeArrayData.ground_globalLabelAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.globalLabel_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.CountableDiagram.globalLabel_firstFinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

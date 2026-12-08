@@ -1,0 +1,5 @@
+'MLEST.HUInfinity.ER.exists_patternFilter_with_unbounded_marker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MLEST.HUInfinity.ER.exists_patternFilter_on_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MLEST.HUInfinity.ER.block_marker_fixed_nonstandard' depends on axioms: [propext, Classical.choice, Quot.sound]
