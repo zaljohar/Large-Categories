@@ -58,7 +58,7 @@ Let $\Delta$ be the initial ordinal of $(\beth_\omega)^+$. The partition hypothe
 
 2.  *The interpreted universal set $V_*$ and the exact set $S_*$ of all interpreted sets exist in $\mathcal W$. The label $S_*$ is the interpreted power of $V_*$ and is an object of $\mathcal T$. The singleton of $V_*$ lies in $\mathcal T$, and $V_*$ lies outside it. The object $S_*$ is strictly above all HU sizes. For every $\mathcal T$-object, there is another admitting a represented injection from it and admitting no reverse represented injection.*
 
-3.  *The ambient category $\operatorname{Cat}_2$ of grade-two categories and functors is represented and contains its own record. The category $\operatorname{Cat}(\mathcal T)$ of internal categories in $\mathcal T$ embeds fully faithfully into $\operatorname{Cat}_2$ by the grade-two record encoding. It is cartesian closed, with represented internal evaluation. In particular, the discrete category on $S_*$ is internal to $\mathcal T$.*
+3.  *The ambient category $\mathrm{Cat}_2$ of grade-two categories and functors is represented and contains its own record. The category $\mathrm{Cat}(\mathcal T)$ of internal categories in $\mathcal T$ embeds fully faithfully into $\mathrm{Cat}_2$ by the grade-two record encoding. It is cartesian closed, with represented internal evaluation. In particular, the discrete category on $S_*$ is internal to $\mathcal T$.*
 
 </div>
 
@@ -180,9 +180,9 @@ Write $R(\alpha)=\chi(V_\alpha)$ whenever $\alpha<\beta$. Its first points are i
 Now let $\delta>\aleph_0$ be the cardinal in the Erdős–Rado hypothesis and write $\delta_0$ for its initial ordinal. Take $I$ to be the lexicographic ordered sum of $\omega$ copies of $\delta_0$. This is a well-order of cardinal $\delta$. Each index is in a specified finite block, a feature used in the subsequent shift argument. For $i\in I$ put 
 
 $$
-\xi_i=\operatorname{otp}\{j\in I:j<i\},\qquad
+\xi_i=\mathrm{otp}\{j\in I:j<i\},\qquad
  \alpha_i=\delta_0+\omega\cdot(\xi_i+1),\qquad
- \lambda=\operatorname{init}(\delta^+).
+ \lambda=\mathrm{init}(\delta^+).
 $$
 
  Each $\alpha_i$ is a limit ordinal. These ordinals satisfy $\alpha_i+n<\alpha_i+\omega\leq\alpha_j$ for $i<j$ and $n<\omega$. The second inequality follows from $\xi_i+1\leq\xi_j$ and ordinal distributivity. Also $\alpha_i+\omega<\lambda$, since its cardinality is at most $\delta$ by the bounds $|\xi_i|\leq\delta$ and $\aleph_0\leq\delta$. Make the earlier choice of $\kappa$ by setting 
@@ -190,7 +190,7 @@ $$
 $$
 \tau=\bigl(\max(\delta,|V_\lambda|)\bigr)^+,
  \qquad \kappa=2^\tau,
- \qquad \beta=\operatorname{init}(\kappa^+).
+ \qquad \beta=\mathrm{init}(\kappa^+).
 $$
 
  Then $\lambda<\beta$ and $\kappa^\tau=\kappa$, by $\tau\cdot\tau=\tau$. In particular $R(\lambda)$ and every rank label under discussion exist on the common carrier $V_\beta$.
@@ -215,7 +215,7 @@ $$
 <a id="eq:ground-power-history"></a>
 
 $$
-\operatorname{Graph}_1(G_i,x,y)
+\mathrm{Graph}_1(G_i,x,y)
  \quad\Longleftrightarrow\quad
  \exists n<\omega\ (x=n\ \land\ y=R(\alpha_i+n)).
 \tag{2}
@@ -223,7 +223,7 @@ $$
 
  Here a first graph edge requires the first pair of its two coordinates to belong in first membership to the graph label. The value at zero is $R_i$. Each successor value is the exact first power of its predecessor, and values are ordered by first inclusion according to membership between their numeral indices. For every $j>i$, every value is a first member of $R_j$ and its first extension is contained in $[R_j]_1$. Each value is first self-free.
 
-In particular, within any elementary stage containing $N$, $0$, $R_i$ and $R_j$ with $i<j$, there exists an exact first graph with these properties relative to that stage. This is elementarity applied to a finite first-language sentence. The sentence states that the graph has only first pairs, has domain exactly $[N]_1$, is total and single-valued there, has initial value $R_i$, takes first successors to exact first powers, respects first inclusion on increasing indices, and has values and their points in $R_j$ with every value first self-free. All the tests in this sentence quantify over first labels, and $\operatorname{Graph}_1$ expands into first pair witnesses and membership. The statement of the sentence therefore makes sense in later models with nonstandard numbers.
+In particular, within any elementary stage containing $N$, $0$, $R_i$ and $R_j$ with $i<j$, there exists an exact first graph with these properties relative to that stage. This is elementarity applied to a finite first-language sentence. The sentence states that the graph has only first pairs, has domain exactly $[N]_1$, is total and single-valued there, has initial value $R_i$, takes first successors to exact first powers, respects first inclusion on increasing indices, and has values and their points in $R_j$ with every value first self-free. All the tests in this sentence quantify over first labels, and $\mathrm{Graph}_1$ expands into first pair witnesses and membership. The statement of the sentence therefore makes sense in later models with nonstandard numbers.
 
 ### 3.3 Two thresholds on the same elementary stages
 
@@ -417,31 +417,31 @@ $$
 
 ## 7. Strict represented size above the HU sets
 
-Write $\operatorname{Small}(s)$ for the transferred mark of a reservoir code. Its ground meaning is that the extension of $s$ has cardinality below $\delta$. The mark is read by the following formulas about graph incidence.
+Write $\mathrm{Small}(s)$ for the transferred mark of a reservoir code. Its ground meaning is that the extension of $s$ has cardinality below $\delta$. The mark is read by the following formulas about graph incidence.
 
 A graph represented by a degree-two label $g$ transports to the incidence of $\rho(g)$ as a graph in the lower stage. An edge between upper points $x,y$ gives an edge between $Jx,Jy$, by applying $J$ to the first pair code and using [(5)](#eq:shifted-memberships). Conversely, any lower first pair code pulls back via $J^{-1}$. Source and target incidence, exact graph typing, totality, single-valuedness, and injectivity are preserved in both directions. These lower conditions are first-order in the auxiliary language. To define a pair, quantify its singleton and doubleton witnesses over the given stage and test their first extensions against the two coordinates. An edge requires such a pair label incident with the graph code. Exact typing asks that every incident label is such a pair with endpoints incident with the source and target codes. The other conditions quantify over the incident points of those codes.
 
-Two uniform ground laws about these formulas transfer to the countable diagram. First, let $s,t,g$ be reservoir codes in one stage. Suppose the edges of $g$ give a total injective relation from $s$ to $t$. This means that each point of $s$ has an edge into $t$ and that two source points joined to the same point of $t$ are equal. If $\operatorname{Small}(t)$ holds, then $\operatorname{Small}(s)$ holds. In the ground, choosing one target for each source point gives an external injection between the actual extensions, which proves the assertion about their marks.
+Two uniform ground laws about these formulas transfer to the countable diagram. First, let $s,t,g$ be reservoir codes in one stage. Suppose the edges of $g$ give a total injective relation from $s$ to $t$. This means that each point of $s$ has an edge into $t$ and that two source points joined to the same point of $t$ are equal. If $\mathrm{Small}(t)$ holds, then $\mathrm{Small}(s)$ holds. In the ground, choosing one target for each source point gives an external injection between the actual extensions, which proves the assertion about their marks.
 
-Second, suppose $\operatorname{Small}(s)$ holds and $\operatorname{Small}(t)$ fails in one ground stage. There is an external injection from the actual extension of $s$, of size below $\delta$, into that of $t$, of size at least $\delta$. Its exact graph of first pair labels is a subset of the stage with cardinality at most that of the source. The ordinary $\delta$-small representative property puts an exact first representative in that very stage. The representative’s extension has a code in the reservoir. Its incidence consists exactly of the pair labels of the chosen injection, so it satisfies exact typing, totality, functionality and injectivity. This proves the first-order existential graph law in the ground. After transfer, applying the inverse of $\rho$ to the resulting lower code and pulling its edges back along $J$ gives an exact represented degree-two injection.
+Second, suppose $\mathrm{Small}(s)$ holds and $\mathrm{Small}(t)$ fails in one ground stage. There is an external injection from the actual extension of $s$, of size below $\delta$, into that of $t$, of size at least $\delta$. Its exact graph of first pair labels is a subset of the stage with cardinality at most that of the source. The ordinary $\delta$-small representative property puts an exact first representative in that very stage. The representative’s extension has a code in the reservoir. Its incidence consists exactly of the pair labels of the chosen injection, so it satisfies exact typing, totality, functionality and injectivity. This proves the first-order existential graph law in the ground. After transfer, applying the inverse of $\rho$ to the resulting lower code and pulling its edges back along $J$ gives an exact represented degree-two injection.
 
 Let $a$ be HU in $A$. A first-transitive witness containing $a$ and consisting of uniform members shows that $a$ and every first member of $a$ are uniform. The extensions of $a$ agree, so its degree-two points are fixed. The code $\rho(a)$ is pointwise fixed and therefore marked small by the enumeration argument of Section [6](#sec:two-step-readout).
 
 To read the mark of $S_*$, let $q=J(\iota p_c)$. It is the shifted marked power at $d_{-4}$ and belongs to the lower stage. By reservation, $\rho(S_*)$ has exactly the first extension of $q$ on the stage at $d_{-2}$. In the ground, any stage containing a marked power retains at least $\delta$ members of its first extension, by the lower cardinal bound for marked powers and the hull’s large-extension bound. A stage reservoir code with that exact first extension therefore lacks the smallness mark. The assertion uses the power mark, stage membership, and universal agreement of incidence with the first relation on the stage. It transfers to $q$ and $\rho(S_*)$. Thus 
 
 $$
-\operatorname{Small}(\rho(a))
+\mathrm{Small}(\rho(a))
         \qquad\text{and}\qquad
-        \neg\operatorname{Small}(\rho(S_*)).
+        \neg\mathrm{Small}(\rho(S_*)).
 $$
 
- The positive graph law gives an exact represented injection $a\to S_*$. If there were an exact represented injection $S_*\to a$, its lower graph and the first graph law would force $\operatorname{Small}(\rho(S_*))$. This proves strict represented size above every HU set, including HU sets outside the admitted object class. The theorem compares represented graphs in the ambient model. Its reduced stages are externally countable.
+ The positive graph law gives an exact represented injection $a\to S_*$. If there were an exact represented injection $S_*\to a$, its lower graph and the first graph law would force $\mathrm{Small}(\rho(S_*))$. This proves strict represented size above every HU set, including HU sets outside the admitted object class. The theorem compares represented graphs in the ambient model. Its reduced stages are externally countable.
 
 <a id="nam:cut"></a>
 
 ## 8. The numbered cut and the interpretation of sethood
 
-Write $x\in_i a$ for membership of grade $i$, and set $\operatorname{ext}_i(a)=\{x:x\in_i a\}$. This last notation denotes a collection in the metatheory. A represented extension is an actual label of the model whose members at the stated grade are exactly that collection. Write $a\subseteq_i b$ when $\operatorname{ext}_i(a)\subseteq\operatorname{ext}_i(b)$, and write $P_1(a)$ for the first powerset, characterized by 
+Write $x\in_i a$ for membership of grade $i$, and set $\mathrm{ext}_i(a)=\{x:x\in_i a\}$. This last notation denotes a collection in the metatheory. A represented extension is an actual label of the model whose members at the stated grade are exactly that collection. Write $a\subseteq_i b$ when $\mathrm{ext}_i(a)\subseteq\mathrm{ext}_i(b)$, and write $P_1(a)$ for the first powerset, characterized by 
 
 $$
 x\in_1 P_1(a)\quad\Longleftrightarrow\quad x\subseteq_1 a.
@@ -449,16 +449,16 @@ $$
 
  The first pair $\langle x,y\rangle_1$ is the Kuratowski pair formed using first singleton and doubleton labels. First extensionality gives its uniqueness. The common first members of the singleton and doubleton recover exactly the first coordinate. The union of their first extensions then recovers the second coordinate, including the case where the two coordinates coincide.
 
-The protected window in $\mathcal H_0$ has upper label $u$, intervening label $b$, lower label $c$ and lower first power $p_c=P_1(c)$. All four labels can be read in $\mathcal H_0$. Let $W=\operatorname{ext}_1(u)$. The structure $\mathcal W$ on $W$ has the following sethood and membership. 
+The protected window in $\mathcal H_0$ has upper label $u$, intervening label $b$, lower label $c$ and lower first power $p_c=P_1(c)$. All four labels can be read in $\mathcal H_0$. Let $W=\mathrm{ext}_1(u)$. The structure $\mathcal W$ on $W$ has the following sethood and membership. 
 
 <a id="nam:sethood"></a>
 <a id="nam:membership"></a>
 
 $$
 \begin{aligned}
-  \operatorname{Set}_{\mathcal W}(a)&\quad\Longleftrightarrow\quad a\in_1 p_c,\qquad\text{(8)}\\
+  \mathrm{Set}_{\mathcal W}(a)&\quad\Longleftrightarrow\quad a\in_1 p_c,\qquad\text{(8)}\\
   x\in_{\mathcal W}a&\quad\Longleftrightarrow\quad
-     \operatorname{Set}_{\mathcal W}(a)\ \land\ x\in_2 a.
+     \mathrm{Set}_{\mathcal W}(a)\ \land\ x\in_2 a.
      \qquad\text{(9)}
 \end{aligned}
 $$
@@ -500,7 +500,7 @@ There is an internal natural index $\nu$ in the graph’s domain distinct from e
 Write $b_n=H(\bar n)$ for the standard values of the graph, so $b_0=b$ and $b_{n+1}=P_1(b_n)$. Define the external naming domain by 
 
 $$
-\mathcal D=\bigcup_{n<\omega}\operatorname{ext}_1(b_n).
+\mathcal D=\bigcup_{n<\omega}\mathrm{ext}_1(b_n).
 $$
 
  The union uses standard natural numbers in the metatheory. The comprehension proofs below use represented labels as parameters.
@@ -521,7 +521,7 @@ For the second assertion, suppose $Q$ holds of all standard numerals and of no n
 
 <div id="nam:bound" class="lemma">
 
-**Lemma 8.2**. *The domain $\mathcal D$ is a proper subcollection of $W$, closed under first pairs. Every interpreted set whose members all belong to $\mathcal D$ has its entire extension contained in $\operatorname{ext}_1(b_n)$ for a single standard $n$.*
+**Lemma 8.2**. *The domain $\mathcal D$ is a proper subcollection of $W$, closed under first pairs. Every interpreted set whose members all belong to $\mathcal D$ has its entire extension contained in $\mathrm{ext}_1(b_n)$ for a single standard $n$.*
 
 </div>
 
@@ -529,9 +529,9 @@ For the second assertion, suppose $Q$ holds of all standard numerals and of no n
 
 *Proof.* Put $q=H(\nu)$. The order clause of the graph and Lemma [8.1](#nam:overspill) give $b_n\subseteq_1 q$ for every standard $n$. The bound clause gives $q\in_1 u$, $q\subseteq_1 u$, and $q\notin_1 q$. Hence $\mathcal D\subseteq W$ and $q\in W\setminus\mathcal D$.
 
-Powers of a first-transitive label remain first-transitive. Indeed, if $x\in_1 y\in_1 P_1(d)$, then $x\in_1 d$, so transitivity of $d$ gives $x\subseteq_1 d$. Transitivity also yields $d\subseteq_1 P_1(d)$. Thus the stages $\operatorname{ext}_1(b_n)$ are increasing. If two labels belong to a common standard stage, their singleton and doubleton labels belong to the next power stage and their Kuratowski pair to the stage after that. This proves the claimed closure.
+Powers of a first-transitive label remain first-transitive. Indeed, if $x\in_1 y\in_1 P_1(d)$, then $x\in_1 d$, so transitivity of $d$ gives $x\subseteq_1 d$. Transitivity also yields $d\subseteq_1 P_1(d)$. Thus the stages $\mathrm{ext}_1(b_n)$ are increasing. If two labels belong to a common standard stage, their singleton and doubleton labels belong to the next power stage and their Kuratowski pair to the stage after that. This proves the claimed closure.
 
-Let $a$ be an interpreted set whose members belong to $\mathcal D$. Choose its exact first representative $a_1$, so $\operatorname{ext}_1(a_1)=\operatorname{ext}_2(a)$. If no standard $b_n$ bounds this extension, the predicate 
+Let $a$ be an interpreted set whose members belong to $\mathcal D$. Choose its exact first representative $a_1$, so $\mathrm{ext}_1(a_1)=\mathrm{ext}_2(a)$. If no standard $b_n$ bounds this extension, the predicate 
 
 $$
 Q(i)\quad\Longleftrightarrow\quad
@@ -539,7 +539,7 @@ Q(i)\quad\Longleftrightarrow\quad
       \bigl(H(i,d)\land x\in_1 a_1\land x\notin_1 d\bigr)
 $$
 
- holds of every standard numeral. It uses only grade one, with the graph and $a_1$ as parameters. By Lemma [8.1](#nam:overspill) it holds of a nonstandard index $i$. Its witness $x$ belongs to some $\operatorname{ext}_1(b_k)$, since it belongs to $a$. The order clause of $H$ and $\bar k\in_1 i$ give $b_k\subseteq_1 d$, contrary to $x\notin_1 d$. ◻
+ holds of every standard numeral. It uses only grade one, with the graph and $a_1$ as parameters. By Lemma [8.1](#nam:overspill) it holds of a nonstandard index $i$. Its witness $x$ belongs to some $\mathrm{ext}_1(b_k)$, since it belongs to $a$. The order clause of $H$ and $\bar k\in_1 i$ give $b_k\subseteq_1 d$, contrary to $x\notin_1 d$. ◻
 
 </div>
 
@@ -603,7 +603,7 @@ $$
 
  Fixed-container comprehension permits grade-two membership with an already named right-hand label, here $a$, and all the other tests use grade one. Admission of $a$ makes the displayed pair use the actual partial value $F(x)$. The resulting extension lies in $W$, since $x\in W$ and $W$ is first-pair closed. The support test therefore gives sethood in $\mathcal W$.
 
-For (PR), choose $a_1$ with $\operatorname{ext}_1(a_1)=\operatorname{ext}_2(a)$. By Lemma [8.2](#nam:bound), this extension lies in $\operatorname{ext}_1(b_k)$ for some standard $k$. Let $e$ have grade-two extension exactly $\operatorname{ext}_1(P_1(a_1))$. Such a label exists by grade-two comprehension for a first membership test. For every first subset $n$ of $a_1$, the first power identity puts $n$ in $b_{k+1}$. Thus every member of $e$ is in $\mathcal D\subseteq W$, so $e$ is an admitted set.
+For (PR), choose $a_1$ with $\mathrm{ext}_1(a_1)=\mathrm{ext}_2(a)$. By Lemma [8.2](#nam:bound), this extension lies in $\mathrm{ext}_1(b_k)$ for some standard $k$. Let $e$ have grade-two extension exactly $\mathrm{ext}_1(P_1(a_1))$. Such a label exists by grade-two comprehension for a first membership test. For every first subset $n$ of $a_1$, the first power identity puts $n$ in $b_{k+1}$. Thus every member of $e$ is in $\mathcal D\subseteq W$, so $e$ is an admitted set.
 
 Grade-two fixed-container comprehension on $a,e$ and first membership gives the exact incidence label $r$. Pair closure puts its extension in $W$, so $r$ is an interpreted set. For a represented subset $s\subseteq_2 a$, support in $W$ gives interpreted sethood and an exact first representative $n$. Its extension is a first subset of $a_1$, whence $n\in_{\mathcal W}e$, and its incidence row is exactly the extension of $s$. A second name with that row has the same first extension, since all first members of a name belong to $a_1$. First extensionality makes the two names equal. Conversely every name has a represented subset as its row, by grade-two comprehension for $x\in_1 n$. Thus each row in the incidence set is indexed by a first subset label, while the local graph records the tagged F-values. ◻
 
@@ -884,7 +884,7 @@ There is also a separate obstruction to admitting the exact ambient $\mathrm{Cat
 
 ## 13. Represented families and set-valued diagrams
 
-A category internal to $\mathcal T$ has an admitted object of objects and an admitted object of arrows, with represented structure maps. Its size can exceed all HU sizes, as happens for the discrete category on $S_*$. Sections [11](#sec:f-internal-categories) and [12](#sec:ambient-agreement) identify its represented functors and transformations with the corresponding maps read in $\operatorname{Cat}_2$. This section considers an additional requirement on a category intended to classify all sets or all internal categories of $\mathcal T$.
+A category internal to $\mathcal T$ has an admitted object of objects and an admitted object of arrows, with represented structure maps. Its size can exceed all HU sizes, as happens for the discrete category on $S_*$. Sections [11](#sec:f-internal-categories) and [12](#sec:ambient-agreement) identify its represented functors and transformations with the corresponding maps read in $\mathrm{Cat}_2$. This section considers an additional requirement on a category intended to classify all sets or all internal categories of $\mathcal T$.
 
 ### 13.1 Internal set-valued presheaves
 
@@ -929,9 +929,9 @@ Call a family of objects represented if its parameters and total space form a ma
 
 </div>
 
-For the terminal category, the action is forced to be the identity, so its set-valued diagrams give $\mathcal T$ itself. A represented Set with a uniform interpretation of elements would give the family in Proposition [13.2](#prop:family-bound). In the usual categorical presentation, this family is read from the arrows out of the chosen terminal set, by pulling back the source map along that point and restricting the target map. Likewise, a represented $\operatorname{Cat}(\mathcal T)$ with uniform decoding of all object and arrow sets would give the last family in the proposition. Section [12](#sec:ambient-agreement) establishes an additional obstruction for the literal presentations by set labels or their interpreted records. A question about an abstract external equivalence of differently named categories would need its own specification of the decoding maps.
+For the terminal category, the action is forced to be the identity, so its set-valued diagrams give $\mathcal T$ itself. A represented Set with a uniform interpretation of elements would give the family in Proposition [13.2](#prop:family-bound). In the usual categorical presentation, this family is read from the arrows out of the chosen terminal set, by pulling back the source map along that point and restricting the target map. Likewise, a represented $\mathrm{Cat}(\mathcal T)$ with uniform decoding of all object and arrow sets would give the last family in the proposition. Section [12](#sec:ambient-agreement) establishes an additional obstruction for the literal presentations by set labels or their interpreted records. A question about an abstract external equivalence of differently named categories would need its own specification of the decoding maps.
 
-The ambient represented Set of the graded development uses all labels of its chosen grade and that grade’s exact maps. Its diagram and rearrangement results are stated at the indicated grades in Section [2.1](#sec:ambient-feferman). The preceding obstructions locate the difference between those collections and set-valued diagrams with arbitrary $\mathcal T$-fibers. They also explain how the ordinary exponential $[C,D]$, for the category objects $C,D$ of $\mathcal T$, and the ambient cylinder construction can both exist even when there is no represented $[C,\operatorname{Set}]$ with a decoder for all $\mathcal T$-valued diagrams.
+The ambient represented Set of the graded development uses all labels of its chosen grade and that grade’s exact maps. Its diagram and rearrangement results are stated at the indicated grades in Section [2.1](#sec:ambient-feferman). The preceding obstructions locate the difference between those collections and set-valued diagrams with arbitrary $\mathcal T$-fibers. They also explain how the ordinary exponential $[C,D]$, for the category objects $C,D$ of $\mathcal T$, and the ambient cylinder construction can both exist even when there is no represented $[C,\mathrm{Set}]$ with a decoder for all $\mathcal T$-valued diagrams.
 
 <a id="sec:set-category-adherence"></a>
 
@@ -953,7 +953,7 @@ There are two questions about any proposed mitigation. The first asks whether th
 
 ### 14.2 The stratified mitigation
 
-Forster, Lewicki and Vidrine develop the Stratified Pseudo-Elephant (SPE) in the setting of stratified set theory. Their category $\mathcal N$ of NF sets includes the universal set. They formulate internal categories and covariant diagrams, distinguish internal presentations from their externalizations, and state an internal full category-of-sets theorem. Lewicki’s thesis places the internal presheaf construction within $\operatorname{cat}(\mathcal N)$, where it can be iterated, and describes its universal structure as relative. The comparison with powersets therefore concerns both closure and the form of the relative operations. For the internal category of sets, see [5, §4, especially Theorem 27](#ref-forster-lewicki-vidrine). For iteration and relative structure, see [6, pp. 6–7, 80–81](#ref-lewicki-thesis).
+Forster, Lewicki and Vidrine develop the Stratified Pseudo-Elephant (SPE) in the setting of stratified set theory. Their category $\mathcal N$ of NF sets includes the universal set. They formulate internal categories and covariant diagrams, distinguish internal presentations from their externalizations, and state an internal full category-of-sets theorem. Lewicki’s thesis places the internal presheaf construction within $\mathrm{cat}(\mathcal N)$, where it can be iterated, and describes its universal structure as relative. The comparison with powersets therefore concerns both closure and the form of the relative operations. For the internal category of sets, see [5, §4, especially Theorem 27](#ref-forster-lewicki-vidrine). For iteration and relative structure, see [6, pp. 6–7, 80–81](#ref-lewicki-thesis).
 
 The singleton functor sends $A$ to $T(A)=\{\{a\}:a\in A\}$ and acts on functions by passing to singleton copies. The stratified relative evaluation for the represented function collection $A\Rightarrow B$ has the form 
 
@@ -984,7 +984,7 @@ The represented Yoneda, Freyd, and Kan results in Section [2.1](#sec:ambient-fe
 
 ## 15. Assembly and formal verification
 
-The ground extension and the shifted diagram give one carrier with two extensional memberships and an exact composition table. Its protected window and numbered history give the interpretation of sets, the partial names, and the local and power naming conditions. The stratified separation proof establishes the window’s full stratified comprehension scheme. The categorical constructions then supply ETCS with choice for all admitted objects and represented graphs. The two transferred size tests give the represented injections from HU sets into $S_*$ and exclude every reverse injection. The ambient record construction and the comparison of exact graphs prove self-objecthood for $\operatorname{Cat}_2$ and the full embedding for $\operatorname{Cat}(\mathcal T)$. Together these give Theorem [1.1](#thm:main). The naturality of internal evaluation comes from internal currying on the same objects and arrows.
+The ground extension and the shifted diagram give one carrier with two extensional memberships and an exact composition table. Its protected window and numbered history give the interpretation of sets, the partial names, and the local and power naming conditions. The stratified separation proof establishes the window’s full stratified comprehension scheme. The categorical constructions then supply ETCS with choice for all admitted objects and represented graphs. The two transferred size tests give the represented injections from HU sets into $S_*$ and exclude every reverse injection. The ambient record construction and the comparison of exact graphs prove self-objecthood for $\mathrm{Cat}_2$ and the full embedding for $\mathrm{Cat}(\mathcal T)$. Together these give Theorem [1.1](#thm:main). The naturality of internal evaluation comes from internal currying on the same objects and arrows.
 
 All steps of this model construction are available in ZFC. For the set-sized frame, ordinary first-order soundness gives consistency of the specified two-level theory relative to ZFC. The F-window and its categorical structure are exhibited on that same frame. The use of the partition theorem and of external ultrafilters here concerns the metatheory of the model construction.
 
